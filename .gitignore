@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+results/
+checkpoints/
+*.keras
+*.h5
+*.npz
+.env
