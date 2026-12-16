@@ -1,0 +1,215 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797387576.735152  810270 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+W0000 00:00:1797387579.358506  810270 gpu_device.cc:2365] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+/home/augustine/anaconda3/envs/final_cc/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+  logger.deprecation(
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797387580.127465  810301 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797387580.153233  810302 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797387580.154737  810303 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797387580.154953  810300 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/augustine/anaconda3/envs/final_cc/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+  logger.deprecation(
+/home/augustine/anaconda3/envs/final_cc/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+  logger.deprecation(
+/home/augustine/anaconda3/envs/final_cc/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+  logger.deprecation(
+E0000 00:00:1797387583.078923  810303 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+E0000 00:00:1797387583.078944  810301 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+E0000 00:00:1797387583.078959  810302 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+I0000 00:00:1797387583.079035  810301 cuda_diagnostics.cc:160] env: CUDA_VISIBLE_DEVICES="-1"
+I0000 00:00:1797387583.079042  810303 cuda_diagnostics.cc:160] env: CUDA_VISIBLE_DEVICES="-1"
+I0000 00:00:1797387583.079131  810301 cuda_diagnostics.cc:163] CUDA_VISIBLE_DEVICES is set to -1 - this hides all GPUs from CUDA
+I0000 00:00:1797387583.079135  810303 cuda_diagnostics.cc:163] CUDA_VISIBLE_DEVICES is set to -1 - this hides all GPUs from CUDA
+I0000 00:00:1797387583.079219  810301 cuda_diagnostics.cc:171] verbose logging is disabled. Rerun with verbose logging (usually --v=1 or --vmodule=cuda_diagnostics=1) to get more diagnostic output from this module
+I0000 00:00:1797387583.079220  810303 cuda_diagnostics.cc:171] verbose logging is disabled. Rerun with verbose logging (usually --v=1 or --vmodule=cuda_diagnostics=1) to get more diagnostic output from this module
+I0000 00:00:1797387583.079221  810301 cuda_diagnostics.cc:176] retrieving CUDA diagnostic information for host: augustine
+I0000 00:00:1797387583.079222  810303 cuda_diagnostics.cc:176] retrieving CUDA diagnostic information for host: augustine
+I0000 00:00:1797387583.079225  810301 cuda_diagnostics.cc:183] hostname: augustine
+I0000 00:00:1797387583.079225  810303 cuda_diagnostics.cc:183] hostname: augustine
+I0000 00:00:1797387583.079345  810301 cuda_diagnostics.cc:190] libcuda reported version is: 580.178.4
+I0000 00:00:1797387583.079348  810303 cuda_diagnostics.cc:190] libcuda reported version is: 580.178.4
+I0000 00:00:1797387583.079366  810301 cuda_diagnostics.cc:194] kernel reported version is: 580.178.4
+I0000 00:00:1797387583.079368  810301 cuda_diagnostics.cc:284] kernel version seems to match DSO: 580.178.4
+I0000 00:00:1797387583.079368  810303 cuda_diagnostics.cc:194] kernel reported version is: 580.178.4
+I0000 00:00:1797387583.079370  810303 cuda_diagnostics.cc:284] kernel version seems to match DSO: 580.178.4
+I0000 00:00:1797387583.079746  810302 cuda_diagnostics.cc:160] env: CUDA_VISIBLE_DEVICES="-1"
+I0000 00:00:1797387583.079763  810302 cuda_diagnostics.cc:163] CUDA_VISIBLE_DEVICES is set to -1 - this hides all GPUs from CUDA
+I0000 00:00:1797387583.079768  810302 cuda_diagnostics.cc:171] verbose logging is disabled. Rerun with verbose logging (usually --v=1 or --vmodule=cuda_diagnostics=1) to get more diagnostic output from this module
+I0000 00:00:1797387583.079770  810302 cuda_diagnostics.cc:176] retrieving CUDA diagnostic information for host: augustine
+I0000 00:00:1797387583.079773  810302 cuda_diagnostics.cc:183] hostname: augustine
+I0000 00:00:1797387583.079879  810302 cuda_diagnostics.cc:190] libcuda reported version is: 580.178.4
+I0000 00:00:1797387583.079899  810302 cuda_diagnostics.cc:194] kernel reported version is: 580.178.4
+I0000 00:00:1797387583.079902  810302 cuda_diagnostics.cc:284] kernel version seems to match DSO: 580.178.4
+/home/augustine/anaconda3/envs/final_cc/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+  logger.deprecation(
+E0000 00:00:1797387583.217220  810300 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+I0000 00:00:1797387583.217250  810300 cuda_diagnostics.cc:160] env: CUDA_VISIBLE_DEVICES="-1"
+I0000 00:00:1797387583.217261  810300 cuda_diagnostics.cc:163] CUDA_VISIBLE_DEVICES is set to -1 - this hides all GPUs from CUDA
+I0000 00:00:1797387583.217266  810300 cuda_diagnostics.cc:171] verbose logging is disabled. Rerun with verbose logging (usually --v=1 or --vmodule=cuda_diagnostics=1) to get more diagnostic output from this module
+I0000 00:00:1797387583.217268  810300 cuda_diagnostics.cc:176] retrieving CUDA diagnostic information for host: augustine
+I0000 00:00:1797387583.217272  810300 cuda_diagnostics.cc:183] hostname: augustine
+I0000 00:00:1797387583.217379  810300 cuda_diagnostics.cc:190] libcuda reported version is: 580.178.4
+I0000 00:00:1797387583.217405  810300 cuda_diagnostics.cc:194] kernel reported version is: 580.178.4
+I0000 00:00:1797387583.217407  810300 cuda_diagnostics.cc:284] kernel version seems to match DSO: 580.178.4
+wave=0 actor=0 pid=810300 seed=66000 success steps=41
+wave=0 actor=1 pid=810301 seed=66001 collision steps=23
+wave=0 actor=2 pid=810302 seed=66002 success steps=57
+wave=0 actor=3 pid=810303 seed=66003 success steps=93
+/home/augustine/anaconda3/envs/final_cc/lib/python3.11/site-packages/keras/src/layers/layer.py:1102: UserWarning: Layer 'memory' (of type LSTM) was passed an input with a mask attached to it. However, this layer does not support masking and will therefore destroy the mask information. Downstream layers will not see the mask.
+  warnings.warn(
+learner update=1 loss=0.030578
+learner update=2 loss=0.293932
+learner update=3 loss=0.091884
+learner update=4 loss=0.101985
+wave=1 actor=0 pid=810300 seed=66004 success steps=45
+wave=1 actor=1 pid=810301 seed=66005 collision steps=85
+wave=1 actor=2 pid=810302 seed=66006 collision steps=31
+wave=1 actor=3 pid=810303 seed=66007 collision steps=40
+learner update=5 loss=0.275190
+learner update=6 loss=0.674412
+learner update=7 loss=0.223152
+learner update=8 loss=0.389618
+wave=2 actor=0 pid=810300 seed=66008 success steps=42
+wave=2 actor=1 pid=810301 seed=66009 collision steps=16
+wave=2 actor=2 pid=810302 seed=66010 collision steps=30
+wave=2 actor=3 pid=810303 seed=66011 success steps=47
+learner update=9 loss=0.228463
+learner update=10 loss=0.065820
+learner update=11 loss=0.312722
+learner update=12 loss=0.084462
+wave=3 actor=0 pid=810300 seed=66012 success steps=43
+wave=3 actor=1 pid=810301 seed=66013 collision steps=20
+wave=3 actor=2 pid=810302 seed=66014 collision steps=30
+wave=3 actor=3 pid=810303 seed=66015 collision steps=25
+learner update=13 loss=0.182829
+learner update=14 loss=0.283940
+learner update=15 loss=0.120917
+learner update=16 loss=0.342473
+validation baseline 1/30 collision
+validation baseline 2/30 collision
+validation baseline 3/30 success
+validation baseline 4/30 collision
+validation baseline 5/30 collision
+validation baseline 6/30 success
+validation baseline 7/30 success
+validation baseline 8/30 success
+validation baseline 9/30 success
+validation baseline 10/30 collision
+validation baseline 11/30 success
+validation baseline 12/30 success
+validation baseline 13/30 success
+validation baseline 14/30 success
+validation baseline 15/30 success
+validation baseline 16/30 collision
+validation baseline 17/30 success
+validation baseline 18/30 success
+validation baseline 19/30 success
+validation baseline 20/30 success
+validation baseline 21/30 success
+validation baseline 22/30 success
+validation baseline 23/30 collision
+validation baseline 24/30 success
+validation baseline 25/30 success
+validation baseline 26/30 collision
+validation baseline 27/30 collision
+validation baseline 28/30 collision
+validation baseline 29/30 success
+validation baseline 30/30 success
+validation candidate 1/30 collision
+validation candidate 2/30 collision
+validation candidate 3/30 collision
+validation candidate 4/30 collision
+validation candidate 5/30 timeout
+validation candidate 6/30 timeout
+validation candidate 7/30 success
+validation candidate 8/30 timeout
+validation candidate 9/30 collision
+validation candidate 10/30 collision
+validation candidate 11/30 timeout
+validation candidate 12/30 collision
+validation candidate 13/30 success
+validation candidate 14/30 success
+validation candidate 15/30 success
+validation candidate 16/30 collision
+validation candidate 17/30 timeout
+validation candidate 18/30 success
+validation candidate 19/30 success
+validation candidate 20/30 success
+validation candidate 21/30 success
+validation candidate 22/30 success
+validation candidate 23/30 collision
+validation candidate 24/30 timeout
+validation candidate 25/30 timeout
+validation candidate 26/30 collision
+validation candidate 27/30 collision
+validation candidate 28/30 collision
+validation candidate 29/30 collision
+validation candidate 30/30 success
+{
+  "actor_pids": {
+    "0": 810300,
+    "1": 810301,
+    "2": 810302,
+    "3": 810303
+  },
+  "learner_pid": 810270,
+  "episodes": 16,
+  "updates": 16,
+  "target_syncs": 2,
+  "burn_in_nonempty_samples": 114,
+  "priority_changes": 119,
+  "actor_weight_versions": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "weights_changed": true,
+  "frozen_integrity": true,
+  "candidate_sha256": "1f9bfea739690ba7444ff713f44e9b1f9d26686a6caa55afda6ad1c081441135",
+  "validation": {
+    "baseline": {
+      "episodes": 30,
+      "success_rate": 0.6666666666666666,
+      "collision_rate": 0.3333333333333333,
+      "timeout_rate": 0.0,
+      "offroad_rate": 0.0,
+      "other_termination_rate": 0.0,
+      "turn_episodes": 25,
+      "unknown_route_episodes": 0,
+      "turn_success_rate": 0.72,
+      "mean_reward": 35.996351104989664,
+      "mean_steps": 38.2,
+      "mean_success_seconds": 8.66,
+      "longest_turn_success_streak": 6,
+      "consecutive_turn_success_windows": 8
+    },
+    "candidate": {
+      "episodes": 30,
+      "success_rate": 0.3333333333333333,
+      "collision_rate": 0.43333333333333335,
+      "timeout_rate": 0.23333333333333334,
+      "offroad_rate": 0.0,
+      "other_termination_rate": 0.0,
+      "turn_episodes": 25,
+      "unknown_route_episodes": 0,
+      "turn_success_rate": 0.4,
+      "mean_reward": 25.51167894488627,
+      "mean_steps": 80.66666666666667,
+      "mean_success_seconds": 8.54,
+      "longest_turn_success_streak": 5,
+      "consecutive_turn_success_windows": 4
+    }
+  },
+  "architecture_smoke_pass": true
+}

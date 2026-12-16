@@ -1,0 +1,44 @@
+{
+  "groups": 10,
+  "episodes_per_group": 30,
+  "seed_start": 60000,
+  "scan_limit": 5000,
+  "versions": {
+    "tensorflow": "2.21.0",
+    "gymnasium": "1.4.0",
+    "highway-env": "1.12.1",
+    "numpy": "2.4.2"
+  },
+  "frozen": {
+    "test_model.py": "ce9f265aac325b79c6c5163a65049edc2f67c932929792f5d8f6ebf5fead003f",
+    "submission/agent.py": "691eeea8f502138d9e5ecc116aafae3ef399c24909408a6a48241bc1047844a9",
+    "models/baseline.keras": "5f78f930283df28affc3fa0c26d6b8b597de7ee9e129c3ce1aad630cd56a6051",
+    "runs/e45/candidate_brake.keras": "4a46f05c205d7a07efd945eff23dee01cea05108c98816cf147695b51c9c8981",
+    "runs/e49_iid/checkpoint_0192.keras": "767bad5804042550f743c71d23dd8d3758970bbf4566df12fcb2e7fc4175f445"
+  },
+  "official_model": "submission/models/best_model.keras",
+  "official_hash": "5f78f930283df28affc3fa0c26d6b8b597de7ee9e129c3ce1aad630cd56a6051",
+  "official_matches_baseline": true,
+  "selection": "ascending seed; natural left route at reset only; before any policy rollout",
+  "diagnostic_only": true,
+  "env_config": {
+    "observation": {
+      "type": "GrayscaleObservation",
+      "observation_shape": [
+        64,
+        64
+      ],
+      "stack_size": 4,
+      "weights": [
+        0.2989,
+        0.587,
+        0.114
+      ]
+    },
+    "screen_width": 600,
+    "screen_height": 600,
+    "policy_frequency": 5,
+    "duration": 40,
+    "destination": null
+  }
+}

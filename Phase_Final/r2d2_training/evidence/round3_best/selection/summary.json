@@ -1,0 +1,20 @@
+{
+  "episodes": 48,
+  "success_rate": 0.7708333333333334,
+  "collision_rate": 0.22916666666666666,
+  "timeout_rate": 0.0,
+  "offroad_rate": 0.0,
+  "other_termination_rate": 0.0,
+  "turn_episodes": 36,
+  "unknown_route_episodes": 0,
+  "turn_success_rate": 0.7777777777777778,
+  "mean_reward": 36.46532337682061,
+  "mean_steps": 39.645833333333336,
+  "mean_success_seconds": 8.805405405405406,
+  "longest_turn_success_streak": 3,
+  "consecutive_turn_success_windows": 5,
+  "model": "runs/more/round3/best_model_brake.keras",
+  "left_episodes": 20,
+  "left_arrivals": 12,
+  "arrivals": 37
+}

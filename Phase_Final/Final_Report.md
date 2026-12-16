@@ -25,7 +25,7 @@ CNN 提取視覺特徵，LSTM 維持循環記憶，Dueling head 估計 Q-values�
 ## 結論
 保留已驗收的正式模型，提交獨立 R2D2 原始碼及實際執行證據；不把 smoke pass 當成新模型效能通過。最終模型來源及教師是否接受同步式實作仍需確認。
 
-## 原始資料索引（完整 Phase_Final 本機包內路徑；本次文件提交不代表這些檔案已同步）
+## 原始資料索引
 - evidence/course_final_test.log；evidence/course_turn/course_turn_results.csv
 - evidence/all_left/runs/e52_left/{manifest.json,episodes.csv,results.json,seeds.json}
 - r2d2_training/evidence/smoke/runs/r2d2_smoke/{manifest.json,proof.json,actors.csv,learner.csv,baseline/episodes.csv,candidate/episodes.csv}

@@ -1,0 +1,58 @@
+{
+  "actor_pids": {
+    "0": 810300,
+    "1": 810301,
+    "2": 810302,
+    "3": 810303
+  },
+  "learner_pid": 810270,
+  "episodes": 16,
+  "updates": 16,
+  "target_syncs": 2,
+  "burn_in_nonempty_samples": 114,
+  "priority_changes": 119,
+  "actor_weight_versions": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "weights_changed": true,
+  "frozen_integrity": true,
+  "candidate_sha256": "1f9bfea739690ba7444ff713f44e9b1f9d26686a6caa55afda6ad1c081441135",
+  "validation": {
+    "baseline": {
+      "episodes": 30,
+      "success_rate": 0.6666666666666666,
+      "collision_rate": 0.3333333333333333,
+      "timeout_rate": 0.0,
+      "offroad_rate": 0.0,
+      "other_termination_rate": 0.0,
+      "turn_episodes": 25,
+      "unknown_route_episodes": 0,
+      "turn_success_rate": 0.72,
+      "mean_reward": 35.996351104989664,
+      "mean_steps": 38.2,
+      "mean_success_seconds": 8.66,
+      "longest_turn_success_streak": 6,
+      "consecutive_turn_success_windows": 8
+    },
+    "candidate": {
+      "episodes": 30,
+      "success_rate": 0.3333333333333333,
+      "collision_rate": 0.43333333333333335,
+      "timeout_rate": 0.23333333333333334,
+      "offroad_rate": 0.0,
+      "other_termination_rate": 0.0,
+      "turn_episodes": 25,
+      "unknown_route_episodes": 0,
+      "turn_success_rate": 0.4,
+      "mean_reward": 25.51167894488627,
+      "mean_steps": 80.66666666666667,
+      "mean_success_seconds": 8.54,
+      "longest_turn_success_streak": 5,
+      "consecutive_turn_success_windows": 4
+    }
+  },
+  "architecture_smoke_pass": true
+}

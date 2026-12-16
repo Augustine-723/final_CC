@@ -1,0 +1,4 @@
+seed,outcome,reward,steps,seconds,route,is_turn
+42901,collision,20.0,25,5.0,o0->o1,True
+42905,success,40.0,40,8.0,o0->o3,True
+42906,success,46.0,46,9.2,o0->o1,True

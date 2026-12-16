@@ -1,0 +1,16 @@
+{
+  "episodes": 30,
+  "success_rate": 0.3333333333333333,
+  "collision_rate": 0.43333333333333335,
+  "timeout_rate": 0.23333333333333334,
+  "offroad_rate": 0.0,
+  "other_termination_rate": 0.0,
+  "turn_episodes": 25,
+  "unknown_route_episodes": 0,
+  "turn_success_rate": 0.4,
+  "mean_reward": 25.51167894488627,
+  "mean_steps": 80.66666666666667,
+  "mean_success_seconds": 8.54,
+  "longest_turn_success_streak": 5,
+  "consecutive_turn_success_windows": 4
+}

@@ -1,8 +1,5 @@
 # Phase Final | 雲端計算期末專案
 
-## 同步狀態
-GitHub 目前僅同步本次可傳輸的文字檔案；完整 Phase_Final.zip 仍需匯入，以下路徑及指令適用完整包，不表示模型、簡報或原始證據已上傳。
-
 ## 現在可提交的版本
 `course_submission/submission/` 是正式模型與 Agent，`test_model.py` 保持原樣。不要將 research_candidates 或 r2d2_training 的候選模型覆蓋到 submission。教師的實際繳交規定優先於此包。
 

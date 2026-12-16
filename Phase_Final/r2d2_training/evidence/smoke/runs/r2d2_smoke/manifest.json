@@ -1,0 +1,37 @@
+{
+  "config": {
+    "output": "runs/r2d2_smoke",
+    "episodes": 16,
+    "actors": 4,
+    "updates_per_wave": 4,
+    "batch_size": 8,
+    "seed": 66000,
+    "validation_seed": 67000,
+    "validation_episodes": 30,
+    "confirm_development_seeds": true,
+    "actor_timeout": 1200
+  },
+  "versions": {
+    "tensorflow": "2.21.0",
+    "gymnasium": "1.4.0",
+    "highway-env": "1.12.1",
+    "numpy": "2.4.2"
+  },
+  "frozen": {
+    "/home/augustine/cloud_computing/r2d2_course_bundle/runs/left_r2d2/best_model.keras": "118f423935564c5b40990e428fd7fe4b4e61025117f5cd456c4c24103bdff863",
+    "submission/models/best_model.keras": "5f78f930283df28affc3fa0c26d6b8b597de7ee9e129c3ce1aad630cd56a6051",
+    "submission/agent.py": "3dc5e4181d123ccf8ecca8bd9c1f4c20da5fbe0f08fd26e22e977a2a6cc94341",
+    "test_model.py": "ce9f265aac325b79c6c5163a65049edc2f67c932929792f5d8f6ebf5fead003f"
+  },
+  "learner_pid": 810270,
+  "gpu": [],
+  "burn_in": 10,
+  "unroll": 12,
+  "n_step": 5,
+  "gamma": 0.99,
+  "replay_alpha": 0.6,
+  "replay_beta": 0.4,
+  "target_sync_updates": 8,
+  "actor_sync": "every rollout wave",
+  "method": "synchronous multi-process R2D2-style hybrid; no asynchronous claim"
+}

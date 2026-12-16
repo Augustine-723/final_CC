@@ -1,0 +1,51 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797385582.508566  805750 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/augustine/anaconda3/envs/final_cc/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+  logger.deprecation(
+W0000 00:00:1797385584.556253  805750 gpu_device.cc:2365] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+01 seed=1000 route=right arrived=True crashed=False steps=41 streak=1
+02 seed=1001 route=straight arrived=True crashed=False steps=41 streak=0
+03 seed=1002 route=left arrived=False crashed=True steps=24 streak=0
+04 seed=1003 route=right arrived=True crashed=False steps=43 streak=1
+05 seed=1004 route=left arrived=False crashed=True steps=25 streak=0
+06 seed=1005 route=straight arrived=True crashed=False steps=44 streak=0
+07 seed=1006 route=left arrived=True crashed=False steps=44 streak=1
+08 seed=1007 route=right arrived=True crashed=False steps=41 streak=2
+09 seed=1008 route=straight arrived=False crashed=True steps=27 streak=0
+10 seed=1009 route=straight arrived=True crashed=False steps=50 streak=0
+11 seed=1010 route=right arrived=True crashed=False steps=46 streak=1
+12 seed=1011 route=left arrived=True crashed=False steps=39 streak=2
+13 seed=1012 route=left arrived=False crashed=True steps=21 streak=0
+14 seed=1013 route=straight arrived=True crashed=False steps=44 streak=0
+15 seed=1014 route=right arrived=True crashed=False steps=44 streak=1
+16 seed=1015 route=straight arrived=False crashed=True steps=26 streak=0
+17 seed=1016 route=left arrived=False crashed=True steps=23 streak=0
+18 seed=1017 route=right arrived=True crashed=False steps=42 streak=1
+19 seed=1018 route=right arrived=True crashed=False steps=43 streak=2
+20 seed=1019 route=left arrived=True crashed=False steps=47 streak=3
+21 seed=1020 route=right arrived=True crashed=False steps=35 streak=4
+22 seed=1021 route=left arrived=True crashed=False steps=40 streak=5
+23 seed=1022 route=straight arrived=True crashed=False steps=39 streak=0
+24 seed=1023 route=straight arrived=False crashed=True steps=20 streak=0
+25 seed=1024 route=left arrived=False crashed=True steps=26 streak=0
+26 seed=1025 route=straight arrived=True crashed=False steps=43 streak=0
+27 seed=1026 route=straight arrived=True crashed=False steps=45 streak=0
+28 seed=1027 route=left arrived=True crashed=False steps=45 streak=1
+29 seed=1028 route=left arrived=True crashed=False steps=48 streak=2
+30 seed=1029 route=left arrived=False crashed=True steps=24 streak=0
+{
+  "episodes": 30,
+  "crashes": 9,
+  "unknown_routes": 0,
+  "longest_consecutive_turns": 5,
+  "best_seeds": [
+    1017,
+    1018,
+    1019,
+    1020,
+    1021
+  ],
+  "three_turns_pass": true
+}

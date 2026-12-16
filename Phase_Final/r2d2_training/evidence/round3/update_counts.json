@@ -1,0 +1,6 @@
+{
+  "environment_steps": 4830,
+  "online_training_updates": 90,
+  "demo_pretraining_updates": 50,
+  "demo_updates_total": 112
+}

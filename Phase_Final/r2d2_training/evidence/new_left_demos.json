@@ -1,0 +1,850 @@
+{
+  "scaling": null,
+  "learner_episodes": 108,
+  "learner_successes": 80,
+  "demonstrations": 12,
+  "rescued_failures": 12,
+  "expert_steps": 665,
+  "episodes": [
+    {
+      "seed": 19000,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 25
+    },
+    {
+      "seed": 19000,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 6,
+      "steps": 52
+    },
+    {
+      "seed": 19001,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19002,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 26
+    },
+    {
+      "seed": 19002,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 6,
+      "steps": 50
+    },
+    {
+      "seed": 19003,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 49
+    },
+    {
+      "seed": 19004,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 44
+    },
+    {
+      "seed": 19005,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 44
+    },
+    {
+      "seed": 19006,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19007,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 21
+    },
+    {
+      "seed": 19007,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 3,
+      "steps": 49
+    },
+    {
+      "seed": 19008,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19009,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 40
+    },
+    {
+      "seed": 19010,
+      "route": "o0->o3",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 21
+    },
+    {
+      "seed": 19011,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 23
+    },
+    {
+      "seed": 19012,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19013,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19014,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 48
+    },
+    {
+      "seed": 19015,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19016,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 40
+    },
+    {
+      "seed": 19017,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 40
+    },
+    {
+      "seed": 19018,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 44
+    },
+    {
+      "seed": 19019,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19020,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 42
+    },
+    {
+      "seed": 19021,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 39
+    },
+    {
+      "seed": 19022,
+      "route": "o0->o3",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 18
+    },
+    {
+      "seed": 19023,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 40
+    },
+    {
+      "seed": 19024,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 46
+    },
+    {
+      "seed": 19025,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 42
+    },
+    {
+      "seed": 19026,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 41
+    },
+    {
+      "seed": 19027,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19028,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 49
+    },
+    {
+      "seed": 19029,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19030,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 47
+    },
+    {
+      "seed": 19031,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 46
+    },
+    {
+      "seed": 19032,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 48
+    },
+    {
+      "seed": 19033,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19034,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 29
+    },
+    {
+      "seed": 19034,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 8,
+      "steps": 89
+    },
+    {
+      "seed": 19035,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 25
+    },
+    {
+      "seed": 19036,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 40
+    },
+    {
+      "seed": 19037,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 25
+    },
+    {
+      "seed": 19038,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 47
+    },
+    {
+      "seed": 19039,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 47
+    },
+    {
+      "seed": 19040,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 47
+    },
+    {
+      "seed": 19041,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 26
+    },
+    {
+      "seed": 19041,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 8,
+      "steps": 54
+    },
+    {
+      "seed": 19042,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 38
+    },
+    {
+      "seed": 19043,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 30
+    },
+    {
+      "seed": 19043,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 9,
+      "steps": 58
+    },
+    {
+      "seed": 19044,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 52
+    },
+    {
+      "seed": 19045,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 41
+    },
+    {
+      "seed": 19046,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 18
+    },
+    {
+      "seed": 19047,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 47
+    },
+    {
+      "seed": 19048,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 44
+    },
+    {
+      "seed": 19049,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 37
+    },
+    {
+      "seed": 19050,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 44
+    },
+    {
+      "seed": 19051,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 29
+    },
+    {
+      "seed": 19052,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 36
+    },
+    {
+      "seed": 19053,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 32
+    },
+    {
+      "seed": 19053,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 8,
+      "steps": 58
+    },
+    {
+      "seed": 19054,
+      "route": "o0->o3",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 25
+    },
+    {
+      "seed": 19055,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 46
+    },
+    {
+      "seed": 19056,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 25
+    },
+    {
+      "seed": 19057,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 46
+    },
+    {
+      "seed": 19058,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 26
+    },
+    {
+      "seed": 19058,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 7,
+      "steps": 54
+    },
+    {
+      "seed": 19059,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19060,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 42
+    },
+    {
+      "seed": 19061,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 44
+    },
+    {
+      "seed": 19062,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19063,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 48
+    },
+    {
+      "seed": 19064,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19065,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 48
+    },
+    {
+      "seed": 19066,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 42
+    },
+    {
+      "seed": 19067,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19068,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 25
+    },
+    {
+      "seed": 19069,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 26
+    },
+    {
+      "seed": 19069,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 5,
+      "steps": 55
+    },
+    {
+      "seed": 19070,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19071,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19072,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 20
+    },
+    {
+      "seed": 19073,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19074,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 42
+    },
+    {
+      "seed": 19075,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19076,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 36
+    },
+    {
+      "seed": 19077,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19078,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19079,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 41
+    },
+    {
+      "seed": 19080,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 39
+    },
+    {
+      "seed": 19081,
+      "route": "o0->o3",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 23
+    },
+    {
+      "seed": 19082,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 21
+    },
+    {
+      "seed": 19083,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19084,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 23
+    },
+    {
+      "seed": 19085,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 39
+    },
+    {
+      "seed": 19086,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 25
+    },
+    {
+      "seed": 19086,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 4,
+      "steps": 84
+    },
+    {
+      "seed": 19087,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 48
+    },
+    {
+      "seed": 19088,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 39
+    },
+    {
+      "seed": 19089,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 24
+    },
+    {
+      "seed": 19089,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 6,
+      "steps": 52
+    },
+    {
+      "seed": 19090,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 20
+    },
+    {
+      "seed": 19091,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 42
+    },
+    {
+      "seed": 19092,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19093,
+      "route": "o0->o1",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 19
+    },
+    {
+      "seed": 19093,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": 3,
+      "steps": 83
+    },
+    {
+      "seed": 19094,
+      "route": "o0->o2",
+      "outcome": "collision",
+      "teacher_start": null,
+      "steps": 24
+    },
+    {
+      "seed": 19095,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 42
+    },
+    {
+      "seed": 19096,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 50
+    },
+    {
+      "seed": 19097,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 46
+    },
+    {
+      "seed": 19098,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 51
+    },
+    {
+      "seed": 19099,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 43
+    },
+    {
+      "seed": 19100,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 46
+    },
+    {
+      "seed": 19101,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 44
+    },
+    {
+      "seed": 19102,
+      "route": "o0->o3",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 42
+    },
+    {
+      "seed": 19103,
+      "route": "o0->o2",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 49
+    },
+    {
+      "seed": 19104,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 45
+    },
+    {
+      "seed": 19105,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 40
+    },
+    {
+      "seed": 19106,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 37
+    },
+    {
+      "seed": 19107,
+      "route": "o0->o1",
+      "outcome": "success",
+      "teacher_start": null,
+      "steps": 47
+    }
+  ]
+}

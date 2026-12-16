@@ -1,0 +1,51 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797060926.152847      82 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797060926.254346      82 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797060928.509593      82 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+/workspace/scratch/5eba7a67062a/.venv/lib/python3.12/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+  logger.deprecation(
+Model loaded successfully!
+Model: submission/models
+Observation space: Box(0, 255, (4, 64, 64), uint8)
+Action space: Discrete(3)
+Episode  1/30 | Reward=  41.000 | Steps= 41 | Crashed=False
+Episode  2/30 | Reward=  41.000 | Steps= 41 | Crashed=False
+Episode  3/30 | Reward=  18.700 | Steps= 24 | Crashed=True
+Episode  4/30 | Reward=  43.000 | Steps= 43 | Crashed=False
+Episode  5/30 | Reward=  19.700 | Steps= 25 | Crashed=True
+Episode  6/30 | Reward=  44.000 | Steps= 44 | Crashed=False
+Episode  7/30 | Reward=  44.000 | Steps= 44 | Crashed=False
+Episode  8/30 | Reward=  41.000 | Steps= 41 | Crashed=False
+Episode  9/30 | Reward=  22.000 | Steps= 27 | Crashed=True
+Episode 10/30 | Reward=  50.000 | Steps= 50 | Crashed=False
+Episode 11/30 | Reward=  46.000 | Steps= 46 | Crashed=False
+Episode 12/30 | Reward=  39.000 | Steps= 39 | Crashed=False
+Episode 13/30 | Reward=  16.000 | Steps= 21 | Crashed=True
+Episode 14/30 | Reward=  44.000 | Steps= 44 | Crashed=False
+Episode 15/30 | Reward=  44.000 | Steps= 44 | Crashed=False
+Episode 16/30 | Reward=  21.000 | Steps= 26 | Crashed=True
+Episode 17/30 | Reward=  17.420 | Steps= 23 | Crashed=True
+Episode 18/30 | Reward=  42.000 | Steps= 42 | Crashed=False
+Episode 19/30 | Reward=  43.000 | Steps= 43 | Crashed=False
+Episode 20/30 | Reward=  47.000 | Steps= 47 | Crashed=False
+Episode 21/30 | Reward=  35.000 | Steps= 35 | Crashed=False
+Episode 22/30 | Reward=  40.000 | Steps= 40 | Crashed=False
+Episode 23/30 | Reward=  39.000 | Steps= 39 | Crashed=False
+Episode 24/30 | Reward=  14.203 | Steps= 20 | Crashed=True
+Episode 25/30 | Reward=  21.000 | Steps= 26 | Crashed=True
+Episode 26/30 | Reward=  43.000 | Steps= 43 | Crashed=False
+Episode 27/30 | Reward=  45.000 | Steps= 45 | Crashed=False
+Episode 28/30 | Reward=  45.000 | Steps= 45 | Crashed=False
+Episode 29/30 | Reward=  48.000 | Steps= 48 | Crashed=False
+Episode 30/30 | Reward=  18.420 | Steps= 24 | Crashed=True
+
+========== Evaluation Results ==========
+Test episodes : 30
+Average reward: 35.748
+Best reward   : 50.000
+Worst reward  : 14.203
+Average steps : 37.3
+Crash count   : 9/30
+Crash rate    : 30.0%

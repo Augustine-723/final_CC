@@ -1,0 +1,1361 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797386288.277811  807492 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+/home/augustine/anaconda3/envs/final_cc/lib/python3.11/site-packages/gymnasium/envs/registration.py:511: DeprecationWarning: [33mWARN: The environment intersection-v0 is out of date. You should consider upgrading to version `v2`.[0m
+  logger.deprecation(
+SCAN 50: 19/300 left seeds
+SCAN 100: 33/300 left seeds
+SCAN 150: 52/300 left seeds
+SCAN 200: 69/300 left seeds
+SCAN 250: 93/300 left seeds
+SCAN 300: 108/300 left seeds
+SCAN 350: 127/300 left seeds
+SCAN 400: 143/300 left seeds
+SCAN 450: 158/300 left seeds
+SCAN 500: 176/300 left seeds
+SCAN 550: 200/300 left seeds
+SCAN 600: 222/300 left seeds
+SCAN 650: 236/300 left seeds
+SCAN 700: 251/300 left seeds
+SCAN 750: 268/300 left seeds
+SCAN 800: 283/300 left seeds
+Frozen 300 left seeds before model evaluation
+W0000 00:00:1797386333.502305  807492 gpu_device.cc:2365] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+baseline group 1/10 episode 1/30 seed=60000 collision streak=0
+baseline group 1/10 episode 2/30 seed=60001 success streak=1
+baseline group 1/10 episode 3/30 seed=60003 success streak=2
+baseline group 1/10 episode 4/30 seed=60005 collision streak=0
+baseline group 1/10 episode 5/30 seed=60006 collision streak=0
+baseline group 1/10 episode 6/30 seed=60008 success streak=1
+baseline group 1/10 episode 7/30 seed=60009 collision streak=0
+baseline group 1/10 episode 8/30 seed=60011 success streak=1
+baseline group 1/10 episode 9/30 seed=60016 success streak=2
+baseline group 1/10 episode 10/30 seed=60017 collision streak=0
+baseline group 1/10 episode 11/30 seed=60021 collision streak=0
+baseline group 1/10 episode 12/30 seed=60022 success streak=1
+baseline group 1/10 episode 13/30 seed=60026 collision streak=0
+baseline group 1/10 episode 14/30 seed=60030 success streak=1
+baseline group 1/10 episode 15/30 seed=60035 collision streak=0
+baseline group 1/10 episode 16/30 seed=60036 collision streak=0
+baseline group 1/10 episode 17/30 seed=60038 success streak=1
+baseline group 1/10 episode 18/30 seed=60039 collision streak=0
+baseline group 1/10 episode 19/30 seed=60045 collision streak=0
+baseline group 1/10 episode 20/30 seed=60055 success streak=1
+baseline group 1/10 episode 21/30 seed=60059 collision streak=0
+baseline group 1/10 episode 22/30 seed=60062 success streak=1
+baseline group 1/10 episode 23/30 seed=60063 collision streak=0
+baseline group 1/10 episode 24/30 seed=60065 collision streak=0
+baseline group 1/10 episode 25/30 seed=60069 success streak=1
+baseline group 1/10 episode 26/30 seed=60078 success streak=2
+baseline group 1/10 episode 27/30 seed=60080 success streak=3
+baseline group 1/10 episode 28/30 seed=60081 collision streak=0
+baseline group 1/10 episode 29/30 seed=60087 success streak=1
+baseline group 1/10 episode 30/30 seed=60089 collision streak=0
+baseline group 2/10 episode 1/30 seed=60094 collision streak=0
+baseline group 2/10 episode 2/30 seed=60096 success streak=1
+baseline group 2/10 episode 3/30 seed=60098 success streak=2
+baseline group 2/10 episode 4/30 seed=60103 collision streak=0
+baseline group 2/10 episode 5/30 seed=60104 success streak=1
+baseline group 2/10 episode 6/30 seed=60111 success streak=2
+baseline group 2/10 episode 7/30 seed=60114 success streak=3
+baseline group 2/10 episode 8/30 seed=60116 success streak=4
+baseline group 2/10 episode 9/30 seed=60122 success streak=5
+baseline group 2/10 episode 10/30 seed=60123 collision streak=0
+baseline group 2/10 episode 11/30 seed=60124 collision streak=0
+baseline group 2/10 episode 12/30 seed=60125 collision streak=0
+baseline group 2/10 episode 13/30 seed=60130 collision streak=0
+baseline group 2/10 episode 14/30 seed=60131 success streak=1
+baseline group 2/10 episode 15/30 seed=60133 collision streak=0
+baseline group 2/10 episode 16/30 seed=60134 success streak=1
+baseline group 2/10 episode 17/30 seed=60135 collision streak=0
+baseline group 2/10 episode 18/30 seed=60140 collision streak=0
+baseline group 2/10 episode 19/30 seed=60143 collision streak=0
+baseline group 2/10 episode 20/30 seed=60145 success streak=1
+baseline group 2/10 episode 21/30 seed=60146 success streak=2
+baseline group 2/10 episode 22/30 seed=60149 collision streak=0
+baseline group 2/10 episode 23/30 seed=60151 success streak=1
+baseline group 2/10 episode 24/30 seed=60153 collision streak=0
+baseline group 2/10 episode 25/30 seed=60154 success streak=1
+baseline group 2/10 episode 26/30 seed=60155 success streak=2
+baseline group 2/10 episode 27/30 seed=60161 collision streak=0
+baseline group 2/10 episode 28/30 seed=60164 success streak=1
+baseline group 2/10 episode 29/30 seed=60172 success streak=2
+baseline group 2/10 episode 30/30 seed=60175 success streak=3
+baseline group 3/10 episode 1/30 seed=60177 collision streak=0
+baseline group 3/10 episode 2/30 seed=60178 success streak=1
+baseline group 3/10 episode 3/30 seed=60182 collision streak=0
+baseline group 3/10 episode 4/30 seed=60184 collision streak=0
+baseline group 3/10 episode 5/30 seed=60186 collision streak=0
+baseline group 3/10 episode 6/30 seed=60189 collision streak=0
+baseline group 3/10 episode 7/30 seed=60190 success streak=1
+baseline group 3/10 episode 8/30 seed=60194 collision streak=0
+baseline group 3/10 episode 9/30 seed=60197 success streak=1
+baseline group 3/10 episode 10/30 seed=60201 collision streak=0
+baseline group 3/10 episode 11/30 seed=60202 collision streak=0
+baseline group 3/10 episode 12/30 seed=60205 success streak=1
+baseline group 3/10 episode 13/30 seed=60207 collision streak=0
+baseline group 3/10 episode 14/30 seed=60210 success streak=1
+baseline group 3/10 episode 15/30 seed=60211 collision streak=0
+baseline group 3/10 episode 16/30 seed=60212 collision streak=0
+baseline group 3/10 episode 17/30 seed=60214 collision streak=0
+baseline group 3/10 episode 18/30 seed=60215 success streak=1
+baseline group 3/10 episode 19/30 seed=60219 success streak=2
+baseline group 3/10 episode 20/30 seed=60221 collision streak=0
+baseline group 3/10 episode 21/30 seed=60223 collision streak=0
+baseline group 3/10 episode 22/30 seed=60224 success streak=1
+baseline group 3/10 episode 23/30 seed=60226 collision streak=0
+baseline group 3/10 episode 24/30 seed=60230 success streak=1
+baseline group 3/10 episode 25/30 seed=60232 success streak=2
+baseline group 3/10 episode 26/30 seed=60237 collision streak=0
+baseline group 3/10 episode 27/30 seed=60240 success streak=1
+baseline group 3/10 episode 28/30 seed=60242 success streak=2
+baseline group 3/10 episode 29/30 seed=60243 success streak=3
+baseline group 3/10 episode 30/30 seed=60245 collision streak=0
+baseline group 4/10 episode 1/30 seed=60246 collision streak=0
+baseline group 4/10 episode 2/30 seed=60248 collision streak=0
+baseline group 4/10 episode 3/30 seed=60249 collision streak=0
+baseline group 4/10 episode 4/30 seed=60250 success streak=1
+baseline group 4/10 episode 5/30 seed=60253 success streak=2
+baseline group 4/10 episode 6/30 seed=60256 collision streak=0
+baseline group 4/10 episode 7/30 seed=60257 success streak=1
+baseline group 4/10 episode 8/30 seed=60259 success streak=2
+baseline group 4/10 episode 9/30 seed=60260 collision streak=0
+baseline group 4/10 episode 10/30 seed=60262 collision streak=0
+baseline group 4/10 episode 11/30 seed=60266 success streak=1
+baseline group 4/10 episode 12/30 seed=60268 success streak=2
+baseline group 4/10 episode 13/30 seed=60275 success streak=3
+baseline group 4/10 episode 14/30 seed=60284 success streak=4
+baseline group 4/10 episode 15/30 seed=60289 success streak=5
+baseline group 4/10 episode 16/30 seed=60290 success streak=6
+baseline group 4/10 episode 17/30 seed=60292 success streak=7
+baseline group 4/10 episode 18/30 seed=60297 collision streak=0
+baseline group 4/10 episode 19/30 seed=60301 success streak=1
+baseline group 4/10 episode 20/30 seed=60302 collision streak=0
+baseline group 4/10 episode 21/30 seed=60305 success streak=1
+baseline group 4/10 episode 22/30 seed=60312 collision streak=0
+baseline group 4/10 episode 23/30 seed=60314 success streak=1
+baseline group 4/10 episode 24/30 seed=60316 success streak=2
+baseline group 4/10 episode 25/30 seed=60317 collision streak=0
+baseline group 4/10 episode 26/30 seed=60318 collision streak=0
+baseline group 4/10 episode 27/30 seed=60322 success streak=1
+baseline group 4/10 episode 28/30 seed=60324 collision streak=0
+baseline group 4/10 episode 29/30 seed=60325 success streak=1
+baseline group 4/10 episode 30/30 seed=60328 success streak=2
+baseline group 5/10 episode 1/30 seed=60331 collision streak=0
+baseline group 5/10 episode 2/30 seed=60337 collision streak=0
+baseline group 5/10 episode 3/30 seed=60338 success streak=1
+baseline group 5/10 episode 4/30 seed=60340 success streak=2
+baseline group 5/10 episode 5/30 seed=60342 success streak=3
+baseline group 5/10 episode 6/30 seed=60343 success streak=4
+baseline group 5/10 episode 7/30 seed=60348 success streak=5
+baseline group 5/10 episode 8/30 seed=60350 collision streak=0
+baseline group 5/10 episode 9/30 seed=60353 success streak=1
+baseline group 5/10 episode 10/30 seed=60358 success streak=2
+baseline group 5/10 episode 11/30 seed=60359 collision streak=0
+baseline group 5/10 episode 12/30 seed=60361 collision streak=0
+baseline group 5/10 episode 13/30 seed=60362 success streak=1
+baseline group 5/10 episode 14/30 seed=60364 success streak=2
+baseline group 5/10 episode 15/30 seed=60366 collision streak=0
+baseline group 5/10 episode 16/30 seed=60369 collision streak=0
+baseline group 5/10 episode 17/30 seed=60370 collision streak=0
+baseline group 5/10 episode 18/30 seed=60372 collision streak=0
+baseline group 5/10 episode 19/30 seed=60373 success streak=1
+baseline group 5/10 episode 20/30 seed=60376 collision streak=0
+baseline group 5/10 episode 21/30 seed=60381 collision streak=0
+baseline group 5/10 episode 22/30 seed=60385 collision streak=0
+baseline group 5/10 episode 23/30 seed=60394 collision streak=0
+baseline group 5/10 episode 24/30 seed=60401 success streak=1
+baseline group 5/10 episode 25/30 seed=60403 success streak=2
+baseline group 5/10 episode 26/30 seed=60404 success streak=3
+baseline group 5/10 episode 27/30 seed=60405 success streak=4
+baseline group 5/10 episode 28/30 seed=60414 collision streak=0
+baseline group 5/10 episode 29/30 seed=60416 collision streak=0
+baseline group 5/10 episode 30/30 seed=60422 collision streak=0
+baseline group 6/10 episode 1/30 seed=60424 success streak=1
+baseline group 6/10 episode 2/30 seed=60434 success streak=2
+baseline group 6/10 episode 3/30 seed=60437 collision streak=0
+baseline group 6/10 episode 4/30 seed=60439 success streak=1
+baseline group 6/10 episode 5/30 seed=60440 collision streak=0
+baseline group 6/10 episode 6/30 seed=60441 success streak=1
+baseline group 6/10 episode 7/30 seed=60445 collision streak=0
+baseline group 6/10 episode 8/30 seed=60447 collision streak=0
+baseline group 6/10 episode 9/30 seed=60450 collision streak=0
+baseline group 6/10 episode 10/30 seed=60454 collision streak=0
+baseline group 6/10 episode 11/30 seed=60457 collision streak=0
+baseline group 6/10 episode 12/30 seed=60458 success streak=1
+baseline group 6/10 episode 13/30 seed=60460 collision streak=0
+baseline group 6/10 episode 14/30 seed=60461 success streak=1
+baseline group 6/10 episode 15/30 seed=60464 success streak=2
+baseline group 6/10 episode 16/30 seed=60465 collision streak=0
+baseline group 6/10 episode 17/30 seed=60468 success streak=1
+baseline group 6/10 episode 18/30 seed=60469 success streak=2
+baseline group 6/10 episode 19/30 seed=60474 success streak=3
+baseline group 6/10 episode 20/30 seed=60475 collision streak=0
+baseline group 6/10 episode 21/30 seed=60479 collision streak=0
+baseline group 6/10 episode 22/30 seed=60481 collision streak=0
+baseline group 6/10 episode 23/30 seed=60485 success streak=1
+baseline group 6/10 episode 24/30 seed=60490 success streak=2
+baseline group 6/10 episode 25/30 seed=60492 success streak=3
+baseline group 6/10 episode 26/30 seed=60495 collision streak=0
+baseline group 6/10 episode 27/30 seed=60500 success streak=1
+baseline group 6/10 episode 28/30 seed=60503 collision streak=0
+baseline group 6/10 episode 29/30 seed=60504 success streak=1
+baseline group 6/10 episode 30/30 seed=60505 collision streak=0
+baseline group 7/10 episode 1/30 seed=60507 success streak=1
+baseline group 7/10 episode 2/30 seed=60512 success streak=2
+baseline group 7/10 episode 3/30 seed=60513 success streak=3
+baseline group 7/10 episode 4/30 seed=60515 success streak=4
+baseline group 7/10 episode 5/30 seed=60519 success streak=5
+baseline group 7/10 episode 6/30 seed=60520 collision streak=0
+baseline group 7/10 episode 7/30 seed=60521 collision streak=0
+baseline group 7/10 episode 8/30 seed=60522 collision streak=0
+baseline group 7/10 episode 9/30 seed=60523 success streak=1
+baseline group 7/10 episode 10/30 seed=60525 success streak=2
+baseline group 7/10 episode 11/30 seed=60528 collision streak=0
+baseline group 7/10 episode 12/30 seed=60529 success streak=1
+baseline group 7/10 episode 13/30 seed=60531 success streak=2
+baseline group 7/10 episode 14/30 seed=60533 collision streak=0
+baseline group 7/10 episode 15/30 seed=60534 success streak=1
+baseline group 7/10 episode 16/30 seed=60538 collision streak=0
+baseline group 7/10 episode 17/30 seed=60541 success streak=1
+baseline group 7/10 episode 18/30 seed=60542 success streak=2
+baseline group 7/10 episode 19/30 seed=60546 collision streak=0
+baseline group 7/10 episode 20/30 seed=60548 success streak=1
+baseline group 7/10 episode 21/30 seed=60551 collision streak=0
+baseline group 7/10 episode 22/30 seed=60552 collision streak=0
+baseline group 7/10 episode 23/30 seed=60554 success streak=1
+baseline group 7/10 episode 24/30 seed=60558 success streak=2
+baseline group 7/10 episode 25/30 seed=60559 collision streak=0
+baseline group 7/10 episode 26/30 seed=60561 collision streak=0
+baseline group 7/10 episode 27/30 seed=60563 collision streak=0
+baseline group 7/10 episode 28/30 seed=60567 success streak=1
+baseline group 7/10 episode 29/30 seed=60568 collision streak=0
+baseline group 7/10 episode 30/30 seed=60570 collision streak=0
+baseline group 8/10 episode 1/30 seed=60575 success streak=1
+baseline group 8/10 episode 2/30 seed=60577 collision streak=0
+baseline group 8/10 episode 3/30 seed=60578 success streak=1
+baseline group 8/10 episode 4/30 seed=60579 collision streak=0
+baseline group 8/10 episode 5/30 seed=60582 success streak=1
+baseline group 8/10 episode 6/30 seed=60584 success streak=2
+baseline group 8/10 episode 7/30 seed=60585 collision streak=0
+baseline group 8/10 episode 8/30 seed=60591 success streak=1
+baseline group 8/10 episode 9/30 seed=60593 collision streak=0
+baseline group 8/10 episode 10/30 seed=60596 collision streak=0
+baseline group 8/10 episode 11/30 seed=60597 success streak=1
+baseline group 8/10 episode 12/30 seed=60598 collision streak=0
+baseline group 8/10 episode 13/30 seed=60603 collision streak=0
+baseline group 8/10 episode 14/30 seed=60605 success streak=1
+baseline group 8/10 episode 15/30 seed=60607 success streak=2
+baseline group 8/10 episode 16/30 seed=60610 collision streak=0
+baseline group 8/10 episode 17/30 seed=60611 collision streak=0
+baseline group 8/10 episode 18/30 seed=60616 collision streak=0
+baseline group 8/10 episode 19/30 seed=60622 success streak=1
+baseline group 8/10 episode 20/30 seed=60624 success streak=2
+baseline group 8/10 episode 21/30 seed=60627 collision streak=0
+baseline group 8/10 episode 22/30 seed=60628 collision streak=0
+baseline group 8/10 episode 23/30 seed=60636 success streak=1
+baseline group 8/10 episode 24/30 seed=60637 success streak=2
+baseline group 8/10 episode 25/30 seed=60643 success streak=3
+baseline group 8/10 episode 26/30 seed=60647 collision streak=0
+baseline group 8/10 episode 27/30 seed=60652 success streak=1
+baseline group 8/10 episode 28/30 seed=60655 collision streak=0
+baseline group 8/10 episode 29/30 seed=60661 success streak=1
+baseline group 8/10 episode 30/30 seed=60664 success streak=2
+baseline group 9/10 episode 1/30 seed=60667 collision streak=0
+baseline group 9/10 episode 2/30 seed=60671 success streak=1
+baseline group 9/10 episode 3/30 seed=60677 collision streak=0
+baseline group 9/10 episode 4/30 seed=60678 collision streak=0
+baseline group 9/10 episode 5/30 seed=60681 collision streak=0
+baseline group 9/10 episode 6/30 seed=60682 success streak=1
+baseline group 9/10 episode 7/30 seed=60684 success streak=2
+baseline group 9/10 episode 8/30 seed=60685 collision streak=0
+baseline group 9/10 episode 9/30 seed=60686 collision streak=0
+baseline group 9/10 episode 10/30 seed=60687 collision streak=0
+baseline group 9/10 episode 11/30 seed=60694 collision streak=0
+baseline group 9/10 episode 12/30 seed=60700 success streak=1
+baseline group 9/10 episode 13/30 seed=60706 success streak=2
+baseline group 9/10 episode 14/30 seed=60707 collision streak=0
+baseline group 9/10 episode 15/30 seed=60708 collision streak=0
+baseline group 9/10 episode 16/30 seed=60709 collision streak=0
+baseline group 9/10 episode 17/30 seed=60710 collision streak=0
+baseline group 9/10 episode 18/30 seed=60711 success streak=1
+baseline group 9/10 episode 19/30 seed=60717 success streak=2
+baseline group 9/10 episode 20/30 seed=60718 success streak=3
+baseline group 9/10 episode 21/30 seed=60724 success streak=4
+baseline group 9/10 episode 22/30 seed=60735 collision streak=0
+baseline group 9/10 episode 23/30 seed=60737 collision streak=0
+baseline group 9/10 episode 24/30 seed=60740 success streak=1
+baseline group 9/10 episode 25/30 seed=60741 collision streak=0
+baseline group 9/10 episode 26/30 seed=60744 collision streak=0
+baseline group 9/10 episode 27/30 seed=60745 success streak=1
+baseline group 9/10 episode 28/30 seed=60749 success streak=2
+baseline group 9/10 episode 29/30 seed=60752 collision streak=0
+baseline group 9/10 episode 30/30 seed=60755 success streak=1
+baseline group 10/10 episode 1/30 seed=60756 success streak=1
+baseline group 10/10 episode 2/30 seed=60764 success streak=2
+baseline group 10/10 episode 3/30 seed=60765 success streak=3
+baseline group 10/10 episode 4/30 seed=60766 collision streak=0
+baseline group 10/10 episode 5/30 seed=60769 success streak=1
+baseline group 10/10 episode 6/30 seed=60772 collision streak=0
+baseline group 10/10 episode 7/30 seed=60774 success streak=1
+baseline group 10/10 episode 8/30 seed=60778 success streak=2
+baseline group 10/10 episode 9/30 seed=60782 collision streak=0
+baseline group 10/10 episode 10/30 seed=60783 success streak=1
+baseline group 10/10 episode 11/30 seed=60786 collision streak=0
+baseline group 10/10 episode 12/30 seed=60796 collision streak=0
+baseline group 10/10 episode 13/30 seed=60797 success streak=1
+baseline group 10/10 episode 14/30 seed=60801 success streak=2
+baseline group 10/10 episode 15/30 seed=60802 collision streak=0
+baseline group 10/10 episode 16/30 seed=60806 collision streak=0
+baseline group 10/10 episode 17/30 seed=60811 success streak=1
+baseline group 10/10 episode 18/30 seed=60813 collision streak=0
+baseline group 10/10 episode 19/30 seed=60815 success streak=1
+baseline group 10/10 episode 20/30 seed=60819 collision streak=0
+baseline group 10/10 episode 21/30 seed=60821 success streak=1
+baseline group 10/10 episode 22/30 seed=60822 success streak=2
+baseline group 10/10 episode 23/30 seed=60823 collision streak=0
+baseline group 10/10 episode 24/30 seed=60825 collision streak=0
+baseline group 10/10 episode 25/30 seed=60831 success streak=1
+baseline group 10/10 episode 26/30 seed=60833 success streak=2
+baseline group 10/10 episode 27/30 seed=60834 success streak=3
+baseline group 10/10 episode 28/30 seed=60836 success streak=4
+baseline group 10/10 episode 29/30 seed=60837 collision streak=0
+baseline group 10/10 episode 30/30 seed=60842 collision streak=0
+e45 group 1/10 episode 1/30 seed=60000 collision streak=0
+e45 group 1/10 episode 2/30 seed=60001 collision streak=0
+e45 group 1/10 episode 3/30 seed=60003 success streak=1
+e45 group 1/10 episode 4/30 seed=60005 success streak=2
+e45 group 1/10 episode 5/30 seed=60006 success streak=3
+e45 group 1/10 episode 6/30 seed=60008 success streak=4
+e45 group 1/10 episode 7/30 seed=60009 collision streak=0
+e45 group 1/10 episode 8/30 seed=60011 success streak=1
+e45 group 1/10 episode 9/30 seed=60016 success streak=2
+e45 group 1/10 episode 10/30 seed=60017 collision streak=0
+e45 group 1/10 episode 11/30 seed=60021 timeout streak=0
+e45 group 1/10 episode 12/30 seed=60022 success streak=1
+e45 group 1/10 episode 13/30 seed=60026 collision streak=0
+e45 group 1/10 episode 14/30 seed=60030 collision streak=0
+e45 group 1/10 episode 15/30 seed=60035 success streak=1
+e45 group 1/10 episode 16/30 seed=60036 collision streak=0
+e45 group 1/10 episode 17/30 seed=60038 success streak=1
+e45 group 1/10 episode 18/30 seed=60039 success streak=2
+e45 group 1/10 episode 19/30 seed=60045 collision streak=0
+e45 group 1/10 episode 20/30 seed=60055 success streak=1
+e45 group 1/10 episode 21/30 seed=60059 success streak=2
+e45 group 1/10 episode 22/30 seed=60062 success streak=3
+e45 group 1/10 episode 23/30 seed=60063 timeout streak=0
+e45 group 1/10 episode 24/30 seed=60065 collision streak=0
+e45 group 1/10 episode 25/30 seed=60069 success streak=1
+e45 group 1/10 episode 26/30 seed=60078 collision streak=0
+e45 group 1/10 episode 27/30 seed=60080 success streak=1
+e45 group 1/10 episode 28/30 seed=60081 collision streak=0
+e45 group 1/10 episode 29/30 seed=60087 collision streak=0
+e45 group 1/10 episode 30/30 seed=60089 collision streak=0
+e45 group 2/10 episode 1/30 seed=60094 collision streak=0
+e45 group 2/10 episode 2/30 seed=60096 success streak=1
+e45 group 2/10 episode 3/30 seed=60098 success streak=2
+e45 group 2/10 episode 4/30 seed=60103 success streak=3
+e45 group 2/10 episode 5/30 seed=60104 collision streak=0
+e45 group 2/10 episode 6/30 seed=60111 success streak=1
+e45 group 2/10 episode 7/30 seed=60114 success streak=2
+e45 group 2/10 episode 8/30 seed=60116 success streak=3
+e45 group 2/10 episode 9/30 seed=60122 success streak=4
+e45 group 2/10 episode 10/30 seed=60123 collision streak=0
+e45 group 2/10 episode 11/30 seed=60124 collision streak=0
+e45 group 2/10 episode 12/30 seed=60125 success streak=1
+e45 group 2/10 episode 13/30 seed=60130 collision streak=0
+e45 group 2/10 episode 14/30 seed=60131 success streak=1
+e45 group 2/10 episode 15/30 seed=60133 collision streak=0
+e45 group 2/10 episode 16/30 seed=60134 success streak=1
+e45 group 2/10 episode 17/30 seed=60135 collision streak=0
+e45 group 2/10 episode 18/30 seed=60140 collision streak=0
+e45 group 2/10 episode 19/30 seed=60143 success streak=1
+e45 group 2/10 episode 20/30 seed=60145 success streak=2
+e45 group 2/10 episode 21/30 seed=60146 success streak=3
+e45 group 2/10 episode 22/30 seed=60149 collision streak=0
+e45 group 2/10 episode 23/30 seed=60151 success streak=1
+e45 group 2/10 episode 24/30 seed=60153 success streak=2
+e45 group 2/10 episode 25/30 seed=60154 success streak=3
+e45 group 2/10 episode 26/30 seed=60155 success streak=4
+e45 group 2/10 episode 27/30 seed=60161 collision streak=0
+e45 group 2/10 episode 28/30 seed=60164 success streak=1
+e45 group 2/10 episode 29/30 seed=60172 collision streak=0
+e45 group 2/10 episode 30/30 seed=60175 success streak=1
+e45 group 3/10 episode 1/30 seed=60177 collision streak=0
+e45 group 3/10 episode 2/30 seed=60178 success streak=1
+e45 group 3/10 episode 3/30 seed=60182 collision streak=0
+e45 group 3/10 episode 4/30 seed=60184 collision streak=0
+e45 group 3/10 episode 5/30 seed=60186 success streak=1
+e45 group 3/10 episode 6/30 seed=60189 success streak=2
+e45 group 3/10 episode 7/30 seed=60190 success streak=3
+e45 group 3/10 episode 8/30 seed=60194 collision streak=0
+e45 group 3/10 episode 9/30 seed=60197 collision streak=0
+e45 group 3/10 episode 10/30 seed=60201 collision streak=0
+e45 group 3/10 episode 11/30 seed=60202 collision streak=0
+e45 group 3/10 episode 12/30 seed=60205 collision streak=0
+e45 group 3/10 episode 13/30 seed=60207 success streak=1
+e45 group 3/10 episode 14/30 seed=60210 success streak=2
+e45 group 3/10 episode 15/30 seed=60211 collision streak=0
+e45 group 3/10 episode 16/30 seed=60212 collision streak=0
+e45 group 3/10 episode 17/30 seed=60214 collision streak=0
+e45 group 3/10 episode 18/30 seed=60215 collision streak=0
+e45 group 3/10 episode 19/30 seed=60219 success streak=1
+e45 group 3/10 episode 20/30 seed=60221 collision streak=0
+e45 group 3/10 episode 21/30 seed=60223 collision streak=0
+e45 group 3/10 episode 22/30 seed=60224 collision streak=0
+e45 group 3/10 episode 23/30 seed=60226 collision streak=0
+e45 group 3/10 episode 24/30 seed=60230 success streak=1
+e45 group 3/10 episode 25/30 seed=60232 success streak=2
+e45 group 3/10 episode 26/30 seed=60237 collision streak=0
+e45 group 3/10 episode 27/30 seed=60240 collision streak=0
+e45 group 3/10 episode 28/30 seed=60242 collision streak=0
+e45 group 3/10 episode 29/30 seed=60243 collision streak=0
+e45 group 3/10 episode 30/30 seed=60245 success streak=1
+e45 group 4/10 episode 1/30 seed=60246 collision streak=0
+e45 group 4/10 episode 2/30 seed=60248 success streak=1
+e45 group 4/10 episode 3/30 seed=60249 success streak=2
+e45 group 4/10 episode 4/30 seed=60250 collision streak=0
+e45 group 4/10 episode 5/30 seed=60253 success streak=1
+e45 group 4/10 episode 6/30 seed=60256 success streak=2
+e45 group 4/10 episode 7/30 seed=60257 collision streak=0
+e45 group 4/10 episode 8/30 seed=60259 collision streak=0
+e45 group 4/10 episode 9/30 seed=60260 collision streak=0
+e45 group 4/10 episode 10/30 seed=60262 success streak=1
+e45 group 4/10 episode 11/30 seed=60266 collision streak=0
+e45 group 4/10 episode 12/30 seed=60268 success streak=1
+e45 group 4/10 episode 13/30 seed=60275 collision streak=0
+e45 group 4/10 episode 14/30 seed=60284 success streak=1
+e45 group 4/10 episode 15/30 seed=60289 success streak=2
+e45 group 4/10 episode 16/30 seed=60290 success streak=3
+e45 group 4/10 episode 17/30 seed=60292 success streak=4
+e45 group 4/10 episode 18/30 seed=60297 collision streak=0
+e45 group 4/10 episode 19/30 seed=60301 collision streak=0
+e45 group 4/10 episode 20/30 seed=60302 collision streak=0
+e45 group 4/10 episode 21/30 seed=60305 collision streak=0
+e45 group 4/10 episode 22/30 seed=60312 collision streak=0
+e45 group 4/10 episode 23/30 seed=60314 collision streak=0
+e45 group 4/10 episode 24/30 seed=60316 success streak=1
+e45 group 4/10 episode 25/30 seed=60317 success streak=2
+e45 group 4/10 episode 26/30 seed=60318 collision streak=0
+e45 group 4/10 episode 27/30 seed=60322 collision streak=0
+e45 group 4/10 episode 28/30 seed=60324 success streak=1
+e45 group 4/10 episode 29/30 seed=60325 success streak=2
+e45 group 4/10 episode 30/30 seed=60328 success streak=3
+e45 group 5/10 episode 1/30 seed=60331 collision streak=0
+e45 group 5/10 episode 2/30 seed=60337 collision streak=0
+e45 group 5/10 episode 3/30 seed=60338 collision streak=0
+e45 group 5/10 episode 4/30 seed=60340 collision streak=0
+e45 group 5/10 episode 5/30 seed=60342 collision streak=0
+e45 group 5/10 episode 6/30 seed=60343 success streak=1
+e45 group 5/10 episode 7/30 seed=60348 success streak=2
+e45 group 5/10 episode 8/30 seed=60350 collision streak=0
+e45 group 5/10 episode 9/30 seed=60353 success streak=1
+e45 group 5/10 episode 10/30 seed=60358 success streak=2
+e45 group 5/10 episode 11/30 seed=60359 success streak=3
+e45 group 5/10 episode 12/30 seed=60361 collision streak=0
+e45 group 5/10 episode 13/30 seed=60362 success streak=1
+e45 group 5/10 episode 14/30 seed=60364 success streak=2
+e45 group 5/10 episode 15/30 seed=60366 success streak=3
+e45 group 5/10 episode 16/30 seed=60369 success streak=4
+e45 group 5/10 episode 17/30 seed=60370 collision streak=0
+e45 group 5/10 episode 18/30 seed=60372 success streak=1
+e45 group 5/10 episode 19/30 seed=60373 collision streak=0
+e45 group 5/10 episode 20/30 seed=60376 success streak=1
+e45 group 5/10 episode 21/30 seed=60381 success streak=2
+e45 group 5/10 episode 22/30 seed=60385 collision streak=0
+e45 group 5/10 episode 23/30 seed=60394 success streak=1
+e45 group 5/10 episode 24/30 seed=60401 collision streak=0
+e45 group 5/10 episode 25/30 seed=60403 success streak=1
+e45 group 5/10 episode 26/30 seed=60404 success streak=2
+e45 group 5/10 episode 27/30 seed=60405 success streak=3
+e45 group 5/10 episode 28/30 seed=60414 success streak=4
+e45 group 5/10 episode 29/30 seed=60416 collision streak=0
+e45 group 5/10 episode 30/30 seed=60422 collision streak=0
+e45 group 6/10 episode 1/30 seed=60424 success streak=1
+e45 group 6/10 episode 2/30 seed=60434 success streak=2
+e45 group 6/10 episode 3/30 seed=60437 collision streak=0
+e45 group 6/10 episode 4/30 seed=60439 collision streak=0
+e45 group 6/10 episode 5/30 seed=60440 success streak=1
+e45 group 6/10 episode 6/30 seed=60441 collision streak=0
+e45 group 6/10 episode 7/30 seed=60445 success streak=1
+e45 group 6/10 episode 8/30 seed=60447 collision streak=0
+e45 group 6/10 episode 9/30 seed=60450 timeout streak=0
+e45 group 6/10 episode 10/30 seed=60454 collision streak=0
+e45 group 6/10 episode 11/30 seed=60457 success streak=1
+e45 group 6/10 episode 12/30 seed=60458 success streak=2
+e45 group 6/10 episode 13/30 seed=60460 success streak=3
+e45 group 6/10 episode 14/30 seed=60461 success streak=4
+e45 group 6/10 episode 15/30 seed=60464 collision streak=0
+e45 group 6/10 episode 16/30 seed=60465 success streak=1
+e45 group 6/10 episode 17/30 seed=60468 success streak=2
+e45 group 6/10 episode 18/30 seed=60469 collision streak=0
+e45 group 6/10 episode 19/30 seed=60474 collision streak=0
+e45 group 6/10 episode 20/30 seed=60475 success streak=1
+e45 group 6/10 episode 21/30 seed=60479 collision streak=0
+e45 group 6/10 episode 22/30 seed=60481 collision streak=0
+e45 group 6/10 episode 23/30 seed=60485 success streak=1
+e45 group 6/10 episode 24/30 seed=60490 success streak=2
+e45 group 6/10 episode 25/30 seed=60492 collision streak=0
+e45 group 6/10 episode 26/30 seed=60495 collision streak=0
+e45 group 6/10 episode 27/30 seed=60500 success streak=1
+e45 group 6/10 episode 28/30 seed=60503 success streak=2
+e45 group 6/10 episode 29/30 seed=60504 success streak=3
+e45 group 6/10 episode 30/30 seed=60505 collision streak=0
+e45 group 7/10 episode 1/30 seed=60507 collision streak=0
+e45 group 7/10 episode 2/30 seed=60512 collision streak=0
+e45 group 7/10 episode 3/30 seed=60513 collision streak=0
+e45 group 7/10 episode 4/30 seed=60515 success streak=1
+e45 group 7/10 episode 5/30 seed=60519 collision streak=0
+e45 group 7/10 episode 6/30 seed=60520 collision streak=0
+e45 group 7/10 episode 7/30 seed=60521 success streak=1
+e45 group 7/10 episode 8/30 seed=60522 collision streak=0
+e45 group 7/10 episode 9/30 seed=60523 success streak=1
+e45 group 7/10 episode 10/30 seed=60525 success streak=2
+e45 group 7/10 episode 11/30 seed=60528 success streak=3
+e45 group 7/10 episode 12/30 seed=60529 collision streak=0
+e45 group 7/10 episode 13/30 seed=60531 collision streak=0
+e45 group 7/10 episode 14/30 seed=60533 success streak=1
+e45 group 7/10 episode 15/30 seed=60534 collision streak=0
+e45 group 7/10 episode 16/30 seed=60538 collision streak=0
+e45 group 7/10 episode 17/30 seed=60541 collision streak=0
+e45 group 7/10 episode 18/30 seed=60542 success streak=1
+e45 group 7/10 episode 19/30 seed=60546 success streak=2
+e45 group 7/10 episode 20/30 seed=60548 success streak=3
+e45 group 7/10 episode 21/30 seed=60551 collision streak=0
+e45 group 7/10 episode 22/30 seed=60552 collision streak=0
+e45 group 7/10 episode 23/30 seed=60554 success streak=1
+e45 group 7/10 episode 24/30 seed=60558 collision streak=0
+e45 group 7/10 episode 25/30 seed=60559 success streak=1
+e45 group 7/10 episode 26/30 seed=60561 collision streak=0
+e45 group 7/10 episode 27/30 seed=60563 success streak=1
+e45 group 7/10 episode 28/30 seed=60567 collision streak=0
+e45 group 7/10 episode 29/30 seed=60568 collision streak=0
+e45 group 7/10 episode 30/30 seed=60570 collision streak=0
+e45 group 8/10 episode 1/30 seed=60575 collision streak=0
+e45 group 8/10 episode 2/30 seed=60577 collision streak=0
+e45 group 8/10 episode 3/30 seed=60578 success streak=1
+e45 group 8/10 episode 4/30 seed=60579 success streak=2
+e45 group 8/10 episode 5/30 seed=60582 success streak=3
+e45 group 8/10 episode 6/30 seed=60584 collision streak=0
+e45 group 8/10 episode 7/30 seed=60585 collision streak=0
+e45 group 8/10 episode 8/30 seed=60591 collision streak=0
+e45 group 8/10 episode 9/30 seed=60593 collision streak=0
+e45 group 8/10 episode 10/30 seed=60596 success streak=1
+e45 group 8/10 episode 11/30 seed=60597 collision streak=0
+e45 group 8/10 episode 12/30 seed=60598 collision streak=0
+e45 group 8/10 episode 13/30 seed=60603 collision streak=0
+e45 group 8/10 episode 14/30 seed=60605 collision streak=0
+e45 group 8/10 episode 15/30 seed=60607 collision streak=0
+e45 group 8/10 episode 16/30 seed=60610 success streak=1
+e45 group 8/10 episode 17/30 seed=60611 collision streak=0
+e45 group 8/10 episode 18/30 seed=60616 timeout streak=0
+e45 group 8/10 episode 19/30 seed=60622 success streak=1
+e45 group 8/10 episode 20/30 seed=60624 success streak=2
+e45 group 8/10 episode 21/30 seed=60627 success streak=3
+e45 group 8/10 episode 22/30 seed=60628 success streak=4
+e45 group 8/10 episode 23/30 seed=60636 success streak=5
+e45 group 8/10 episode 24/30 seed=60637 collision streak=0
+e45 group 8/10 episode 25/30 seed=60643 collision streak=0
+e45 group 8/10 episode 26/30 seed=60647 collision streak=0
+e45 group 8/10 episode 27/30 seed=60652 collision streak=0
+e45 group 8/10 episode 28/30 seed=60655 collision streak=0
+e45 group 8/10 episode 29/30 seed=60661 collision streak=0
+e45 group 8/10 episode 30/30 seed=60664 collision streak=0
+e45 group 9/10 episode 1/30 seed=60667 collision streak=0
+e45 group 9/10 episode 2/30 seed=60671 collision streak=0
+e45 group 9/10 episode 3/30 seed=60677 success streak=1
+e45 group 9/10 episode 4/30 seed=60678 collision streak=0
+e45 group 9/10 episode 5/30 seed=60681 success streak=1
+e45 group 9/10 episode 6/30 seed=60682 success streak=2
+e45 group 9/10 episode 7/30 seed=60684 collision streak=0
+e45 group 9/10 episode 8/30 seed=60685 collision streak=0
+e45 group 9/10 episode 9/30 seed=60686 collision streak=0
+e45 group 9/10 episode 10/30 seed=60687 success streak=1
+e45 group 9/10 episode 11/30 seed=60694 collision streak=0
+e45 group 9/10 episode 12/30 seed=60700 success streak=1
+e45 group 9/10 episode 13/30 seed=60706 success streak=2
+e45 group 9/10 episode 14/30 seed=60707 success streak=3
+e45 group 9/10 episode 15/30 seed=60708 success streak=4
+e45 group 9/10 episode 16/30 seed=60709 success streak=5
+e45 group 9/10 episode 17/30 seed=60710 collision streak=0
+e45 group 9/10 episode 18/30 seed=60711 collision streak=0
+e45 group 9/10 episode 19/30 seed=60717 success streak=1
+e45 group 9/10 episode 20/30 seed=60718 collision streak=0
+e45 group 9/10 episode 21/30 seed=60724 success streak=1
+e45 group 9/10 episode 22/30 seed=60735 collision streak=0
+e45 group 9/10 episode 23/30 seed=60737 success streak=1
+e45 group 9/10 episode 24/30 seed=60740 success streak=2
+e45 group 9/10 episode 25/30 seed=60741 collision streak=0
+e45 group 9/10 episode 26/30 seed=60744 success streak=1
+e45 group 9/10 episode 27/30 seed=60745 collision streak=0
+e45 group 9/10 episode 28/30 seed=60749 success streak=1
+e45 group 9/10 episode 29/30 seed=60752 success streak=2
+e45 group 9/10 episode 30/30 seed=60755 collision streak=0
+e45 group 10/10 episode 1/30 seed=60756 success streak=1
+e45 group 10/10 episode 2/30 seed=60764 success streak=2
+e45 group 10/10 episode 3/30 seed=60765 success streak=3
+e45 group 10/10 episode 4/30 seed=60766 collision streak=0
+e45 group 10/10 episode 5/30 seed=60769 success streak=1
+e45 group 10/10 episode 6/30 seed=60772 collision streak=0
+e45 group 10/10 episode 7/30 seed=60774 success streak=1
+e45 group 10/10 episode 8/30 seed=60778 success streak=2
+e45 group 10/10 episode 9/30 seed=60782 success streak=3
+e45 group 10/10 episode 10/30 seed=60783 success streak=4
+e45 group 10/10 episode 11/30 seed=60786 success streak=5
+e45 group 10/10 episode 12/30 seed=60796 collision streak=0
+e45 group 10/10 episode 13/30 seed=60797 collision streak=0
+e45 group 10/10 episode 14/30 seed=60801 collision streak=0
+e45 group 10/10 episode 15/30 seed=60802 success streak=1
+e45 group 10/10 episode 16/30 seed=60806 collision streak=0
+e45 group 10/10 episode 17/30 seed=60811 success streak=1
+e45 group 10/10 episode 18/30 seed=60813 timeout streak=0
+e45 group 10/10 episode 19/30 seed=60815 success streak=1
+e45 group 10/10 episode 20/30 seed=60819 collision streak=0
+e45 group 10/10 episode 21/30 seed=60821 collision streak=0
+e45 group 10/10 episode 22/30 seed=60822 collision streak=0
+e45 group 10/10 episode 23/30 seed=60823 collision streak=0
+e45 group 10/10 episode 24/30 seed=60825 success streak=1
+e45 group 10/10 episode 25/30 seed=60831 collision streak=0
+e45 group 10/10 episode 26/30 seed=60833 collision streak=0
+e45 group 10/10 episode 27/30 seed=60834 success streak=1
+e45 group 10/10 episode 28/30 seed=60836 collision streak=0
+e45 group 10/10 episode 29/30 seed=60837 success streak=1
+e45 group 10/10 episode 30/30 seed=60842 collision streak=0
+e49_192 group 1/10 episode 1/30 seed=60000 collision streak=0
+e49_192 group 1/10 episode 2/30 seed=60001 collision streak=0
+e49_192 group 1/10 episode 3/30 seed=60003 success streak=1
+e49_192 group 1/10 episode 4/30 seed=60005 success streak=2
+e49_192 group 1/10 episode 5/30 seed=60006 success streak=3
+e49_192 group 1/10 episode 6/30 seed=60008 collision streak=0
+e49_192 group 1/10 episode 7/30 seed=60009 collision streak=0
+e49_192 group 1/10 episode 8/30 seed=60011 success streak=1
+e49_192 group 1/10 episode 9/30 seed=60016 success streak=2
+e49_192 group 1/10 episode 10/30 seed=60017 collision streak=0
+e49_192 group 1/10 episode 11/30 seed=60021 success streak=1
+e49_192 group 1/10 episode 12/30 seed=60022 success streak=2
+e49_192 group 1/10 episode 13/30 seed=60026 collision streak=0
+e49_192 group 1/10 episode 14/30 seed=60030 collision streak=0
+e49_192 group 1/10 episode 15/30 seed=60035 success streak=1
+e49_192 group 1/10 episode 16/30 seed=60036 collision streak=0
+e49_192 group 1/10 episode 17/30 seed=60038 success streak=1
+e49_192 group 1/10 episode 18/30 seed=60039 success streak=2
+e49_192 group 1/10 episode 19/30 seed=60045 collision streak=0
+e49_192 group 1/10 episode 20/30 seed=60055 success streak=1
+e49_192 group 1/10 episode 21/30 seed=60059 success streak=2
+e49_192 group 1/10 episode 22/30 seed=60062 success streak=3
+e49_192 group 1/10 episode 23/30 seed=60063 collision streak=0
+e49_192 group 1/10 episode 24/30 seed=60065 collision streak=0
+e49_192 group 1/10 episode 25/30 seed=60069 success streak=1
+e49_192 group 1/10 episode 26/30 seed=60078 collision streak=0
+e49_192 group 1/10 episode 27/30 seed=60080 success streak=1
+e49_192 group 1/10 episode 28/30 seed=60081 collision streak=0
+e49_192 group 1/10 episode 29/30 seed=60087 collision streak=0
+e49_192 group 1/10 episode 30/30 seed=60089 collision streak=0
+e49_192 group 2/10 episode 1/30 seed=60094 collision streak=0
+e49_192 group 2/10 episode 2/30 seed=60096 success streak=1
+e49_192 group 2/10 episode 3/30 seed=60098 success streak=2
+e49_192 group 2/10 episode 4/30 seed=60103 success streak=3
+e49_192 group 2/10 episode 5/30 seed=60104 collision streak=0
+e49_192 group 2/10 episode 6/30 seed=60111 success streak=1
+e49_192 group 2/10 episode 7/30 seed=60114 success streak=2
+e49_192 group 2/10 episode 8/30 seed=60116 success streak=3
+e49_192 group 2/10 episode 9/30 seed=60122 success streak=4
+e49_192 group 2/10 episode 10/30 seed=60123 collision streak=0
+e49_192 group 2/10 episode 11/30 seed=60124 collision streak=0
+e49_192 group 2/10 episode 12/30 seed=60125 success streak=1
+e49_192 group 2/10 episode 13/30 seed=60130 collision streak=0
+e49_192 group 2/10 episode 14/30 seed=60131 success streak=1
+e49_192 group 2/10 episode 15/30 seed=60133 collision streak=0
+e49_192 group 2/10 episode 16/30 seed=60134 success streak=1
+e49_192 group 2/10 episode 17/30 seed=60135 collision streak=0
+e49_192 group 2/10 episode 18/30 seed=60140 collision streak=0
+e49_192 group 2/10 episode 19/30 seed=60143 success streak=1
+e49_192 group 2/10 episode 20/30 seed=60145 success streak=2
+e49_192 group 2/10 episode 21/30 seed=60146 success streak=3
+e49_192 group 2/10 episode 22/30 seed=60149 success streak=4
+e49_192 group 2/10 episode 23/30 seed=60151 success streak=5
+e49_192 group 2/10 episode 24/30 seed=60153 success streak=6
+e49_192 group 2/10 episode 25/30 seed=60154 success streak=7
+e49_192 group 2/10 episode 26/30 seed=60155 success streak=8
+e49_192 group 2/10 episode 27/30 seed=60161 collision streak=0
+e49_192 group 2/10 episode 28/30 seed=60164 success streak=1
+e49_192 group 2/10 episode 29/30 seed=60172 collision streak=0
+e49_192 group 2/10 episode 30/30 seed=60175 success streak=1
+e49_192 group 3/10 episode 1/30 seed=60177 success streak=1
+e49_192 group 3/10 episode 2/30 seed=60178 success streak=2
+e49_192 group 3/10 episode 3/30 seed=60182 collision streak=0
+e49_192 group 3/10 episode 4/30 seed=60184 collision streak=0
+e49_192 group 3/10 episode 5/30 seed=60186 success streak=1
+e49_192 group 3/10 episode 6/30 seed=60189 success streak=2
+e49_192 group 3/10 episode 7/30 seed=60190 success streak=3
+e49_192 group 3/10 episode 8/30 seed=60194 collision streak=0
+e49_192 group 3/10 episode 9/30 seed=60197 collision streak=0
+e49_192 group 3/10 episode 10/30 seed=60201 collision streak=0
+e49_192 group 3/10 episode 11/30 seed=60202 collision streak=0
+e49_192 group 3/10 episode 12/30 seed=60205 collision streak=0
+e49_192 group 3/10 episode 13/30 seed=60207 success streak=1
+e49_192 group 3/10 episode 14/30 seed=60210 success streak=2
+e49_192 group 3/10 episode 15/30 seed=60211 collision streak=0
+e49_192 group 3/10 episode 16/30 seed=60212 collision streak=0
+e49_192 group 3/10 episode 17/30 seed=60214 collision streak=0
+e49_192 group 3/10 episode 18/30 seed=60215 collision streak=0
+e49_192 group 3/10 episode 19/30 seed=60219 success streak=1
+e49_192 group 3/10 episode 20/30 seed=60221 success streak=2
+e49_192 group 3/10 episode 21/30 seed=60223 collision streak=0
+e49_192 group 3/10 episode 22/30 seed=60224 collision streak=0
+e49_192 group 3/10 episode 23/30 seed=60226 collision streak=0
+e49_192 group 3/10 episode 24/30 seed=60230 success streak=1
+e49_192 group 3/10 episode 25/30 seed=60232 success streak=2
+e49_192 group 3/10 episode 26/30 seed=60237 collision streak=0
+e49_192 group 3/10 episode 27/30 seed=60240 collision streak=0
+e49_192 group 3/10 episode 28/30 seed=60242 collision streak=0
+e49_192 group 3/10 episode 29/30 seed=60243 collision streak=0
+e49_192 group 3/10 episode 30/30 seed=60245 success streak=1
+e49_192 group 4/10 episode 1/30 seed=60246 collision streak=0
+e49_192 group 4/10 episode 2/30 seed=60248 collision streak=0
+e49_192 group 4/10 episode 3/30 seed=60249 success streak=1
+e49_192 group 4/10 episode 4/30 seed=60250 collision streak=0
+e49_192 group 4/10 episode 5/30 seed=60253 success streak=1
+e49_192 group 4/10 episode 6/30 seed=60256 success streak=2
+e49_192 group 4/10 episode 7/30 seed=60257 collision streak=0
+e49_192 group 4/10 episode 8/30 seed=60259 collision streak=0
+e49_192 group 4/10 episode 9/30 seed=60260 collision streak=0
+e49_192 group 4/10 episode 10/30 seed=60262 success streak=1
+e49_192 group 4/10 episode 11/30 seed=60266 success streak=2
+e49_192 group 4/10 episode 12/30 seed=60268 success streak=3
+e49_192 group 4/10 episode 13/30 seed=60275 collision streak=0
+e49_192 group 4/10 episode 14/30 seed=60284 success streak=1
+e49_192 group 4/10 episode 15/30 seed=60289 success streak=2
+e49_192 group 4/10 episode 16/30 seed=60290 success streak=3
+e49_192 group 4/10 episode 17/30 seed=60292 success streak=4
+e49_192 group 4/10 episode 18/30 seed=60297 collision streak=0
+e49_192 group 4/10 episode 19/30 seed=60301 collision streak=0
+e49_192 group 4/10 episode 20/30 seed=60302 collision streak=0
+e49_192 group 4/10 episode 21/30 seed=60305 collision streak=0
+e49_192 group 4/10 episode 22/30 seed=60312 collision streak=0
+e49_192 group 4/10 episode 23/30 seed=60314 collision streak=0
+e49_192 group 4/10 episode 24/30 seed=60316 success streak=1
+e49_192 group 4/10 episode 25/30 seed=60317 success streak=2
+e49_192 group 4/10 episode 26/30 seed=60318 collision streak=0
+e49_192 group 4/10 episode 27/30 seed=60322 collision streak=0
+e49_192 group 4/10 episode 28/30 seed=60324 success streak=1
+e49_192 group 4/10 episode 29/30 seed=60325 success streak=2
+e49_192 group 4/10 episode 30/30 seed=60328 success streak=3
+e49_192 group 5/10 episode 1/30 seed=60331 collision streak=0
+e49_192 group 5/10 episode 2/30 seed=60337 collision streak=0
+e49_192 group 5/10 episode 3/30 seed=60338 collision streak=0
+e49_192 group 5/10 episode 4/30 seed=60340 collision streak=0
+e49_192 group 5/10 episode 5/30 seed=60342 collision streak=0
+e49_192 group 5/10 episode 6/30 seed=60343 success streak=1
+e49_192 group 5/10 episode 7/30 seed=60348 success streak=2
+e49_192 group 5/10 episode 8/30 seed=60350 collision streak=0
+e49_192 group 5/10 episode 9/30 seed=60353 success streak=1
+e49_192 group 5/10 episode 10/30 seed=60358 success streak=2
+e49_192 group 5/10 episode 11/30 seed=60359 collision streak=0
+e49_192 group 5/10 episode 12/30 seed=60361 collision streak=0
+e49_192 group 5/10 episode 13/30 seed=60362 success streak=1
+e49_192 group 5/10 episode 14/30 seed=60364 success streak=2
+e49_192 group 5/10 episode 15/30 seed=60366 success streak=3
+e49_192 group 5/10 episode 16/30 seed=60369 success streak=4
+e49_192 group 5/10 episode 17/30 seed=60370 collision streak=0
+e49_192 group 5/10 episode 18/30 seed=60372 success streak=1
+e49_192 group 5/10 episode 19/30 seed=60373 collision streak=0
+e49_192 group 5/10 episode 20/30 seed=60376 success streak=1
+e49_192 group 5/10 episode 21/30 seed=60381 success streak=2
+e49_192 group 5/10 episode 22/30 seed=60385 collision streak=0
+e49_192 group 5/10 episode 23/30 seed=60394 success streak=1
+e49_192 group 5/10 episode 24/30 seed=60401 collision streak=0
+e49_192 group 5/10 episode 25/30 seed=60403 success streak=1
+e49_192 group 5/10 episode 26/30 seed=60404 success streak=2
+e49_192 group 5/10 episode 27/30 seed=60405 collision streak=0
+e49_192 group 5/10 episode 28/30 seed=60414 success streak=1
+e49_192 group 5/10 episode 29/30 seed=60416 collision streak=0
+e49_192 group 5/10 episode 30/30 seed=60422 collision streak=0
+e49_192 group 6/10 episode 1/30 seed=60424 success streak=1
+e49_192 group 6/10 episode 2/30 seed=60434 success streak=2
+e49_192 group 6/10 episode 3/30 seed=60437 collision streak=0
+e49_192 group 6/10 episode 4/30 seed=60439 collision streak=0
+e49_192 group 6/10 episode 5/30 seed=60440 success streak=1
+e49_192 group 6/10 episode 6/30 seed=60441 success streak=2
+e49_192 group 6/10 episode 7/30 seed=60445 success streak=3
+e49_192 group 6/10 episode 8/30 seed=60447 collision streak=0
+e49_192 group 6/10 episode 9/30 seed=60450 success streak=1
+e49_192 group 6/10 episode 10/30 seed=60454 collision streak=0
+e49_192 group 6/10 episode 11/30 seed=60457 success streak=1
+e49_192 group 6/10 episode 12/30 seed=60458 success streak=2
+e49_192 group 6/10 episode 13/30 seed=60460 success streak=3
+e49_192 group 6/10 episode 14/30 seed=60461 success streak=4
+e49_192 group 6/10 episode 15/30 seed=60464 collision streak=0
+e49_192 group 6/10 episode 16/30 seed=60465 success streak=1
+e49_192 group 6/10 episode 17/30 seed=60468 success streak=2
+e49_192 group 6/10 episode 18/30 seed=60469 success streak=3
+e49_192 group 6/10 episode 19/30 seed=60474 collision streak=0
+e49_192 group 6/10 episode 20/30 seed=60475 success streak=1
+e49_192 group 6/10 episode 21/30 seed=60479 collision streak=0
+e49_192 group 6/10 episode 22/30 seed=60481 collision streak=0
+e49_192 group 6/10 episode 23/30 seed=60485 success streak=1
+e49_192 group 6/10 episode 24/30 seed=60490 success streak=2
+e49_192 group 6/10 episode 25/30 seed=60492 collision streak=0
+e49_192 group 6/10 episode 26/30 seed=60495 collision streak=0
+e49_192 group 6/10 episode 27/30 seed=60500 success streak=1
+e49_192 group 6/10 episode 28/30 seed=60503 success streak=2
+e49_192 group 6/10 episode 29/30 seed=60504 success streak=3
+e49_192 group 6/10 episode 30/30 seed=60505 success streak=4
+e49_192 group 7/10 episode 1/30 seed=60507 collision streak=0
+e49_192 group 7/10 episode 2/30 seed=60512 success streak=1
+e49_192 group 7/10 episode 3/30 seed=60513 collision streak=0
+e49_192 group 7/10 episode 4/30 seed=60515 success streak=1
+e49_192 group 7/10 episode 5/30 seed=60519 collision streak=0
+e49_192 group 7/10 episode 6/30 seed=60520 success streak=1
+e49_192 group 7/10 episode 7/30 seed=60521 success streak=2
+e49_192 group 7/10 episode 8/30 seed=60522 collision streak=0
+e49_192 group 7/10 episode 9/30 seed=60523 success streak=1
+e49_192 group 7/10 episode 10/30 seed=60525 success streak=2
+e49_192 group 7/10 episode 11/30 seed=60528 success streak=3
+e49_192 group 7/10 episode 12/30 seed=60529 success streak=4
+e49_192 group 7/10 episode 13/30 seed=60531 collision streak=0
+e49_192 group 7/10 episode 14/30 seed=60533 success streak=1
+e49_192 group 7/10 episode 15/30 seed=60534 collision streak=0
+e49_192 group 7/10 episode 16/30 seed=60538 collision streak=0
+e49_192 group 7/10 episode 17/30 seed=60541 collision streak=0
+e49_192 group 7/10 episode 18/30 seed=60542 success streak=1
+e49_192 group 7/10 episode 19/30 seed=60546 success streak=2
+e49_192 group 7/10 episode 20/30 seed=60548 success streak=3
+e49_192 group 7/10 episode 21/30 seed=60551 collision streak=0
+e49_192 group 7/10 episode 22/30 seed=60552 collision streak=0
+e49_192 group 7/10 episode 23/30 seed=60554 success streak=1
+e49_192 group 7/10 episode 24/30 seed=60558 collision streak=0
+e49_192 group 7/10 episode 25/30 seed=60559 success streak=1
+e49_192 group 7/10 episode 26/30 seed=60561 success streak=2
+e49_192 group 7/10 episode 27/30 seed=60563 success streak=3
+e49_192 group 7/10 episode 28/30 seed=60567 collision streak=0
+e49_192 group 7/10 episode 29/30 seed=60568 collision streak=0
+e49_192 group 7/10 episode 30/30 seed=60570 collision streak=0
+e49_192 group 8/10 episode 1/30 seed=60575 collision streak=0
+e49_192 group 8/10 episode 2/30 seed=60577 collision streak=0
+e49_192 group 8/10 episode 3/30 seed=60578 success streak=1
+e49_192 group 8/10 episode 4/30 seed=60579 success streak=2
+e49_192 group 8/10 episode 5/30 seed=60582 success streak=3
+e49_192 group 8/10 episode 6/30 seed=60584 collision streak=0
+e49_192 group 8/10 episode 7/30 seed=60585 collision streak=0
+e49_192 group 8/10 episode 8/30 seed=60591 collision streak=0
+e49_192 group 8/10 episode 9/30 seed=60593 collision streak=0
+e49_192 group 8/10 episode 10/30 seed=60596 success streak=1
+e49_192 group 8/10 episode 11/30 seed=60597 collision streak=0
+e49_192 group 8/10 episode 12/30 seed=60598 collision streak=0
+e49_192 group 8/10 episode 13/30 seed=60603 collision streak=0
+e49_192 group 8/10 episode 14/30 seed=60605 collision streak=0
+e49_192 group 8/10 episode 15/30 seed=60607 collision streak=0
+e49_192 group 8/10 episode 16/30 seed=60610 success streak=1
+e49_192 group 8/10 episode 17/30 seed=60611 collision streak=0
+e49_192 group 8/10 episode 18/30 seed=60616 collision streak=0
+e49_192 group 8/10 episode 19/30 seed=60622 success streak=1
+e49_192 group 8/10 episode 20/30 seed=60624 success streak=2
+e49_192 group 8/10 episode 21/30 seed=60627 success streak=3
+e49_192 group 8/10 episode 22/30 seed=60628 success streak=4
+e49_192 group 8/10 episode 23/30 seed=60636 success streak=5
+e49_192 group 8/10 episode 24/30 seed=60637 success streak=6
+e49_192 group 8/10 episode 25/30 seed=60643 collision streak=0
+e49_192 group 8/10 episode 26/30 seed=60647 collision streak=0
+e49_192 group 8/10 episode 27/30 seed=60652 collision streak=0
+e49_192 group 8/10 episode 28/30 seed=60655 collision streak=0
+e49_192 group 8/10 episode 29/30 seed=60661 collision streak=0
+e49_192 group 8/10 episode 30/30 seed=60664 collision streak=0
+e49_192 group 9/10 episode 1/30 seed=60667 collision streak=0
+e49_192 group 9/10 episode 2/30 seed=60671 success streak=1
+e49_192 group 9/10 episode 3/30 seed=60677 success streak=2
+e49_192 group 9/10 episode 4/30 seed=60678 collision streak=0
+e49_192 group 9/10 episode 5/30 seed=60681 success streak=1
+e49_192 group 9/10 episode 6/30 seed=60682 success streak=2
+e49_192 group 9/10 episode 7/30 seed=60684 collision streak=0
+e49_192 group 9/10 episode 8/30 seed=60685 collision streak=0
+e49_192 group 9/10 episode 9/30 seed=60686 collision streak=0
+e49_192 group 9/10 episode 10/30 seed=60687 success streak=1
+e49_192 group 9/10 episode 11/30 seed=60694 collision streak=0
+e49_192 group 9/10 episode 12/30 seed=60700 success streak=1
+e49_192 group 9/10 episode 13/30 seed=60706 success streak=2
+e49_192 group 9/10 episode 14/30 seed=60707 success streak=3
+e49_192 group 9/10 episode 15/30 seed=60708 success streak=4
+e49_192 group 9/10 episode 16/30 seed=60709 success streak=5
+e49_192 group 9/10 episode 17/30 seed=60710 collision streak=0
+e49_192 group 9/10 episode 18/30 seed=60711 collision streak=0
+e49_192 group 9/10 episode 19/30 seed=60717 success streak=1
+e49_192 group 9/10 episode 20/30 seed=60718 collision streak=0
+e49_192 group 9/10 episode 21/30 seed=60724 success streak=1
+e49_192 group 9/10 episode 22/30 seed=60735 collision streak=0
+e49_192 group 9/10 episode 23/30 seed=60737 success streak=1
+e49_192 group 9/10 episode 24/30 seed=60740 success streak=2
+e49_192 group 9/10 episode 25/30 seed=60741 collision streak=0
+e49_192 group 9/10 episode 26/30 seed=60744 success streak=1
+e49_192 group 9/10 episode 27/30 seed=60745 collision streak=0
+e49_192 group 9/10 episode 28/30 seed=60749 success streak=1
+e49_192 group 9/10 episode 29/30 seed=60752 success streak=2
+e49_192 group 9/10 episode 30/30 seed=60755 collision streak=0
+e49_192 group 10/10 episode 1/30 seed=60756 success streak=1
+e49_192 group 10/10 episode 2/30 seed=60764 success streak=2
+e49_192 group 10/10 episode 3/30 seed=60765 success streak=3
+e49_192 group 10/10 episode 4/30 seed=60766 collision streak=0
+e49_192 group 10/10 episode 5/30 seed=60769 success streak=1
+e49_192 group 10/10 episode 6/30 seed=60772 success streak=2
+e49_192 group 10/10 episode 7/30 seed=60774 success streak=3
+e49_192 group 10/10 episode 8/30 seed=60778 success streak=4
+e49_192 group 10/10 episode 9/30 seed=60782 success streak=5
+e49_192 group 10/10 episode 10/30 seed=60783 success streak=6
+e49_192 group 10/10 episode 11/30 seed=60786 success streak=7
+e49_192 group 10/10 episode 12/30 seed=60796 success streak=8
+e49_192 group 10/10 episode 13/30 seed=60797 collision streak=0
+e49_192 group 10/10 episode 14/30 seed=60801 collision streak=0
+e49_192 group 10/10 episode 15/30 seed=60802 success streak=1
+e49_192 group 10/10 episode 16/30 seed=60806 collision streak=0
+e49_192 group 10/10 episode 17/30 seed=60811 success streak=1
+e49_192 group 10/10 episode 18/30 seed=60813 success streak=2
+e49_192 group 10/10 episode 19/30 seed=60815 success streak=3
+e49_192 group 10/10 episode 20/30 seed=60819 collision streak=0
+e49_192 group 10/10 episode 21/30 seed=60821 collision streak=0
+e49_192 group 10/10 episode 22/30 seed=60822 collision streak=0
+e49_192 group 10/10 episode 23/30 seed=60823 collision streak=0
+e49_192 group 10/10 episode 24/30 seed=60825 success streak=1
+e49_192 group 10/10 episode 25/30 seed=60831 collision streak=0
+e49_192 group 10/10 episode 26/30 seed=60833 collision streak=0
+e49_192 group 10/10 episode 27/30 seed=60834 success streak=1
+e49_192 group 10/10 episode 28/30 seed=60836 collision streak=0
+e49_192 group 10/10 episode 29/30 seed=60837 success streak=1
+e49_192 group 10/10 episode 30/30 seed=60842 collision streak=0
+{
+  "models": {
+    "baseline": {
+      "episodes": 300,
+      "successes": 153,
+      "success_rate": 0.51,
+      "passed_groups": 10,
+      "total_groups": 10,
+      "pass_rate": 1.0,
+      "longest_streak": 7,
+      "crashes": 147,
+      "timeouts": 0,
+      "first_pass_episodes": [
+        27,
+        7,
+        29,
+        13,
+        5,
+        19,
+        3,
+        25,
+        20,
+        3
+      ]
+    },
+    "e45": {
+      "episodes": 300,
+      "successes": 145,
+      "success_rate": 0.48333333333333334,
+      "passed_groups": 10,
+      "total_groups": 10,
+      "pass_rate": 1.0,
+      "longest_streak": 5,
+      "crashes": 150,
+      "timeouts": 5,
+      "first_pass_episodes": [
+        5,
+        4,
+        7,
+        16,
+        11,
+        13,
+        11,
+        5,
+        14,
+        3
+      ]
+    },
+    "e49_192": {
+      "episodes": 300,
+      "successes": 159,
+      "success_rate": 0.53,
+      "passed_groups": 10,
+      "total_groups": 10,
+      "pass_rate": 1.0,
+      "longest_streak": 8,
+      "crashes": 141,
+      "timeouts": 0,
+      "first_pass_episodes": [
+        5,
+        4,
+        7,
+        12,
+        15,
+        7,
+        11,
+        5,
+        14,
+        3
+      ]
+    }
+  },
+  "groups": [
+    {
+      "model": "baseline",
+      "group": 1,
+      "episodes": 30,
+      "successes": 14,
+      "success_rate": 0.4666666666666667,
+      "crashes": 16,
+      "timeouts": 0,
+      "longest_streak": 3,
+      "first_pass_episode": 27,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 2,
+      "episodes": 30,
+      "successes": 17,
+      "success_rate": 0.5666666666666667,
+      "crashes": 13,
+      "timeouts": 0,
+      "longest_streak": 5,
+      "first_pass_episode": 7,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 3,
+      "episodes": 30,
+      "successes": 13,
+      "success_rate": 0.43333333333333335,
+      "crashes": 17,
+      "timeouts": 0,
+      "longest_streak": 3,
+      "first_pass_episode": 29,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 4,
+      "episodes": 30,
+      "successes": 18,
+      "success_rate": 0.6,
+      "crashes": 12,
+      "timeouts": 0,
+      "longest_streak": 7,
+      "first_pass_episode": 13,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 5,
+      "episodes": 30,
+      "successes": 14,
+      "success_rate": 0.4666666666666667,
+      "crashes": 16,
+      "timeouts": 0,
+      "longest_streak": 5,
+      "first_pass_episode": 5,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 6,
+      "episodes": 30,
+      "successes": 15,
+      "success_rate": 0.5,
+      "crashes": 15,
+      "timeouts": 0,
+      "longest_streak": 3,
+      "first_pass_episode": 19,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 7,
+      "episodes": 30,
+      "successes": 16,
+      "success_rate": 0.5333333333333333,
+      "crashes": 14,
+      "timeouts": 0,
+      "longest_streak": 5,
+      "first_pass_episode": 3,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 8,
+      "episodes": 30,
+      "successes": 16,
+      "success_rate": 0.5333333333333333,
+      "crashes": 14,
+      "timeouts": 0,
+      "longest_streak": 3,
+      "first_pass_episode": 25,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 9,
+      "episodes": 30,
+      "successes": 13,
+      "success_rate": 0.43333333333333335,
+      "crashes": 17,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 20,
+      "three_turns_pass": true
+    },
+    {
+      "model": "baseline",
+      "group": 10,
+      "episodes": 30,
+      "successes": 17,
+      "success_rate": 0.5666666666666667,
+      "crashes": 13,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 3,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 1,
+      "episodes": 30,
+      "successes": 15,
+      "success_rate": 0.5,
+      "crashes": 13,
+      "timeouts": 2,
+      "longest_streak": 4,
+      "first_pass_episode": 5,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 2,
+      "episodes": 30,
+      "successes": 19,
+      "success_rate": 0.6333333333333333,
+      "crashes": 11,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 4,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 3,
+      "episodes": 30,
+      "successes": 10,
+      "success_rate": 0.3333333333333333,
+      "crashes": 20,
+      "timeouts": 0,
+      "longest_streak": 3,
+      "first_pass_episode": 7,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 4,
+      "episodes": 30,
+      "successes": 15,
+      "success_rate": 0.5,
+      "crashes": 15,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 16,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 5,
+      "episodes": 30,
+      "successes": 17,
+      "success_rate": 0.5666666666666667,
+      "crashes": 13,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 11,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 6,
+      "episodes": 30,
+      "successes": 16,
+      "success_rate": 0.5333333333333333,
+      "crashes": 13,
+      "timeouts": 1,
+      "longest_streak": 4,
+      "first_pass_episode": 13,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 7,
+      "episodes": 30,
+      "successes": 12,
+      "success_rate": 0.4,
+      "crashes": 18,
+      "timeouts": 0,
+      "longest_streak": 3,
+      "first_pass_episode": 11,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 8,
+      "episodes": 30,
+      "successes": 10,
+      "success_rate": 0.3333333333333333,
+      "crashes": 19,
+      "timeouts": 1,
+      "longest_streak": 5,
+      "first_pass_episode": 5,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 9,
+      "episodes": 30,
+      "successes": 16,
+      "success_rate": 0.5333333333333333,
+      "crashes": 14,
+      "timeouts": 0,
+      "longest_streak": 5,
+      "first_pass_episode": 14,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e45",
+      "group": 10,
+      "episodes": 30,
+      "successes": 15,
+      "success_rate": 0.5,
+      "crashes": 14,
+      "timeouts": 1,
+      "longest_streak": 5,
+      "first_pass_episode": 3,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 1,
+      "episodes": 30,
+      "successes": 15,
+      "success_rate": 0.5,
+      "crashes": 15,
+      "timeouts": 0,
+      "longest_streak": 3,
+      "first_pass_episode": 5,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 2,
+      "episodes": 30,
+      "successes": 20,
+      "success_rate": 0.6666666666666666,
+      "crashes": 10,
+      "timeouts": 0,
+      "longest_streak": 8,
+      "first_pass_episode": 4,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 3,
+      "episodes": 30,
+      "successes": 12,
+      "success_rate": 0.4,
+      "crashes": 18,
+      "timeouts": 0,
+      "longest_streak": 3,
+      "first_pass_episode": 7,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 4,
+      "episodes": 30,
+      "successes": 15,
+      "success_rate": 0.5,
+      "crashes": 15,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 12,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 5,
+      "episodes": 30,
+      "successes": 15,
+      "success_rate": 0.5,
+      "crashes": 15,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 15,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 6,
+      "episodes": 30,
+      "successes": 20,
+      "success_rate": 0.6666666666666666,
+      "crashes": 10,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 7,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 7,
+      "episodes": 30,
+      "successes": 16,
+      "success_rate": 0.5333333333333333,
+      "crashes": 14,
+      "timeouts": 0,
+      "longest_streak": 4,
+      "first_pass_episode": 11,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 8,
+      "episodes": 30,
+      "successes": 11,
+      "success_rate": 0.36666666666666664,
+      "crashes": 19,
+      "timeouts": 0,
+      "longest_streak": 6,
+      "first_pass_episode": 5,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 9,
+      "episodes": 30,
+      "successes": 17,
+      "success_rate": 0.5666666666666667,
+      "crashes": 13,
+      "timeouts": 0,
+      "longest_streak": 5,
+      "first_pass_episode": 14,
+      "three_turns_pass": true
+    },
+    {
+      "model": "e49_192",
+      "group": 10,
+      "episodes": 30,
+      "successes": 18,
+      "success_rate": 0.6,
+      "crashes": 12,
+      "timeouts": 0,
+      "longest_streak": 8,
+      "first_pass_episode": 3,
+      "three_turns_pass": true
+    }
+  ],
+  "frozen_verified": true,
+  "diagnostic_only": true
+}

@@ -1,0 +1,14 @@
+{
+  "episodes": 30,
+  "crashes": 9,
+  "unknown_routes": 0,
+  "longest_consecutive_turns": 5,
+  "best_seeds": [
+    1017,
+    1018,
+    1019,
+    1020,
+    1021
+  ],
+  "three_turns_pass": true
+}
