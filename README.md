@@ -1,30 +1,23 @@
-# final_CC
+# final_CC — 2026 official intersection assignment
 
-Vision-Based Autonomous Driving at Intersections Using DRQN and R2D2.
+**The uploaded final_student.zip (2026-12-18) supersedes the previous experiment environment and grading assumptions.**
 
-## Scope
-Single-agent Highway-env Intersection, four consecutive grayscale frames, CNN-DQN baseline, DRQN and R2D2. Grading target: 60 + 20 + 10 + 10. Course starter/evaluator settings have not yet been verified; current configuration is provisional.
+## Current authoritative task
 
-## Phase 1–2: environment smoke test
-Run from the repository root (Python 3.11 recommended):
-```sh
-python -m pip install -r requirements.txt
-python -m unittest discover -s tests -v
-python -m scripts.check_env --episodes 5 --seed 42
-```
-Or Docker:
-```sh
-docker build -t final-cc:phase2 .
-docker run --rm final-cc:phase2 python -m unittest discover -s tests -v
-docker run --rm -v "$PWD/results:/app/results" final-cc:phase2 python -m scripts.check_env --episodes 5 --seed 42
-```
+- Fixed left turn: intersection-v0 with destination o1, GrayscaleObservation (4,64,64), scaling 0.76, 5 Hz, duration 40 seconds.
+- Python 3.11, TensorFlow 2.21.0, Gymnasium 1.4.0, highway-env 1.12.1, NumPy 2.4.2; CPU inference.
+- Official 20-point task: **up to three candidate models, four episodes per candidate, 3/4 successful left turns in one candidate gets 20 points**. The highest group's score counts; the 30-episode public test is not the four-episode grade.
+- +60 single agent from four frames, +10 DRQN, +10 R2D2, contingent on teacher review.
+- Submit **one complete project ZIP** containing training source, unmodified teacher test_model.py, requirements.txt, README, logs and 1–3 self-contained submission/modelN/ Agent+best_model.keras folders. Submitting only a trained weight file is insufficient per new README.
 
-Outputs: results/smoke/episodes.csv, frame_stack.png, intersection.gif (first episode), summary.json.
-The random policy is a smoke-test policy, not a trained model. A fixed route o0 -> o1 and speed-only meta-actions are used initially; the simulator tracks steering. Traffic is not disabled. Confirm these choices against the official grader before training. Frame history repeats the first image on reset; thereafter one new image per policy step. Replay should store uint8; normalize only in model preprocessing. No kinematic data is exposed to the policy.
+## Documentation
 
-For local TensorFlow development: `python -m pip install -r requirements-train.txt`. GPU support requires a compatible CUDA setup; Docker here is for CPU environment verification only.
+- [Fixed official setup and grading](official_2026/ENVIRONMENT.md)
+- [133-file GitHub inventory and compatibility findings](official_2026/REPOSITORY_AUDIT.md)
+- [Exact official Python package pins](official_2026/requirements.txt)
 
-## Status
-- Phase 1–2: initial implementation committed; runtime verification pending.
-- Phase 3–9: planned, no trained models or scores claimed.
-See docs/workflow.md.
+## Legacy status (do not discard)
+
+Root configs/src/tests and requirements represent an **older 84×84** smoke-test implementation. The Phase_Final directory contains previous 64×64 recurrent training and archived results, much of it using destination=None. **Neither previous success rates nor the original checkpoint are verified on the new scaling=0.76 fixed-left-turn environment.** Preserve all code/evidence; do not present historical 70% or 10/10 grouped performance as the new teacher score.
+
+The teacher starter final_student.zip has no trained models and its train.py has six TODOs. Copy the unmodified starter to final_student/ before attempting grading; do not change the official test or environment. A CPU public compatibility PASS is distinct from actual task success. Reassess all candidates under new rules.
